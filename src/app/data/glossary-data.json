@@ -1,0 +1,275 @@
+[
+  {
+    "term": "Component",
+    "definition": "A reusable building block in Angular applications that encapsulates template, styles, and logic. Components are the fundamental building blocks of Angular apps.",
+    "domains": ["Angular"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Directive",
+    "definition": "A class that adds behavior to elements in Angular templates. Directives can modify the DOM structure or appearance.",
+    "domains": ["Angular"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Dependency Injection",
+    "definition": "A design pattern used in Angular where dependencies are provided to a class rather than the class creating them itself. This promotes loose coupling and testability.",
+    "domains": ["Angular"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "JSX",
+    "definition": "JavaScript XML - a syntax extension that allows you to write HTML-like code in JavaScript. Used in React to describe what the UI should look like.",
+    "domains": ["React"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Hook",
+    "definition": "Special functions in React that let you use state and other React features in functional components. Examples include useState, useEffect, and useContext.",
+    "domains": ["React"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Virtual DOM",
+    "definition": "A programming concept where a virtual representation of the UI is kept in memory and synced with the real DOM by a library such as React. This improves performance by minimizing direct DOM manipulation.",
+    "domains": ["React"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Native Module",
+    "definition": "A bridge between JavaScript and native code (Java/Kotlin for Android, Objective-C/Swift for iOS) in React Native applications. Allows access to platform-specific APIs.",
+    "domains": ["React Native"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Bridge",
+    "definition": "The communication layer between JavaScript and native code in React Native. It enables JavaScript to call native modules and vice versa.",
+    "domains": ["React Native"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Metro Bundler",
+    "definition": "The JavaScript bundler used by React Native. It transpiles JavaScript code and bundles assets for React Native applications.",
+    "domains": ["React Native"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Module",
+    "definition": "A reusable piece of code in Node.js that can be imported and used in other files. Node.js uses CommonJS modules by default (require/module.exports).",
+    "domains": ["Node.js"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Event Loop",
+    "definition": "The mechanism that allows Node.js to perform non-blocking I/O operations. It handles asynchronous callbacks and enables Node.js to handle many concurrent operations efficiently.",
+    "domains": ["Node.js"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "NPM",
+    "definition": "Node Package Manager - the default package manager for Node.js. Used to install, manage, and share JavaScript packages and dependencies.",
+    "domains": ["Node.js"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "ACID",
+    "definition": "Atomicity, Consistency, Isolation, Durability - four properties that guarantee reliable database transactions. Ensures data integrity and reliability.",
+    "domains": ["Database"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Normalization",
+    "definition": "The process of organizing data in a database to reduce redundancy and dependency. It involves dividing large tables into smaller, related tables.",
+    "domains": ["Database"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Index",
+    "definition": "A database structure that improves the speed of data retrieval operations. An index creates an entry for each value in the indexed column, allowing faster lookups.",
+    "domains": ["Database"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "API",
+    "definition": "Application Programming Interface - a set of protocols and tools for building software applications. Defines how different software components should interact.",
+    "domains": ["General"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "REST",
+    "definition": "Representational State Transfer - an architectural style for designing networked applications. RESTful APIs use HTTP methods (GET, POST, PUT, DELETE) to perform operations.",
+    "domains": ["General"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "JSON",
+    "definition": "JavaScript Object Notation - a lightweight data interchange format that is easy for humans to read and write, and easy for machines to parse and generate.",
+    "domains": ["General"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Flexbox",
+    "definition": "A CSS layout method that allows you to design flexible and responsive layout structures. It provides an efficient way to distribute space and align items in a container.",
+    "domains": ["CSS"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Grid",
+    "definition": "CSS Grid Layout - a two-dimensional layout system that allows you to create complex layouts with rows and columns. Provides precise control over element positioning.",
+    "domains": ["CSS"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Media Query",
+    "definition": "A CSS feature that allows you to apply styles based on device characteristics such as screen width, height, or orientation. Essential for responsive web design.",
+    "domains": ["CSS"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Variable",
+    "definition": "In SASS, variables allow you to store values that can be reused throughout your stylesheet. Variables are prefixed with a dollar sign ($).",
+    "domains": ["SASS"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Mixin",
+    "definition": "A reusable block of SASS code that can be included in other styles. Mixins can accept parameters, making them flexible and powerful for creating reusable styles.",
+    "domains": ["SASS"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Nesting",
+    "definition": "A SASS feature that allows you to nest CSS selectors inside one another, matching the HTML structure. This makes stylesheets more readable and maintainable.",
+    "domains": ["SASS"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Utility Class",
+    "definition": "Pre-built CSS classes in Tailwind CSS that apply specific styles. Examples include 'p-4' for padding, 'text-center' for text alignment, and 'bg-blue-500' for background color.",
+    "domains": ["Tailwind CSS"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Responsive Design",
+    "definition": "In Tailwind CSS, responsive design is achieved using breakpoint prefixes (sm:, md:, lg:, xl:, 2xl:) that apply styles at different screen sizes. This allows mobile-first responsive layouts.",
+    "domains": ["Tailwind CSS"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Purging",
+    "definition": "The process in Tailwind CSS that removes unused CSS classes from your final build. This keeps the production CSS file small by only including classes you actually use.",
+    "domains": ["Tailwind CSS"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Semantic HTML",
+    "definition": "Using HTML elements that convey meaning and structure, not just presentation. Examples include <header>, <nav>, <main>, <article>, <section>, and <footer>.",
+    "domains": ["HTML"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Accessibility",
+    "definition": "In HTML, accessibility refers to making web content usable by people with disabilities. This includes proper use of ARIA attributes, alt text for images, and semantic markup.",
+    "domains": ["HTML"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "DOCTYPE",
+    "definition": "Document Type Declaration - tells the browser which version of HTML the document is using. Modern HTML5 documents use <!DOCTYPE html> to ensure standards mode rendering.",
+    "domains": ["HTML"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Closure",
+    "definition": "A JavaScript feature where an inner function has access to variables in its outer (enclosing) function's scope, even after the outer function has returned. Closures are created every time a function is created.",
+    "domains": ["JavaScript"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Promise",
+    "definition": "A JavaScript object representing the eventual completion or failure of an asynchronous operation. Promises provide a cleaner way to handle asynchronous code than callbacks.",
+    "domains": ["JavaScript"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Hoisting",
+    "definition": "A JavaScript behavior where variable and function declarations are moved to the top of their scope before code execution. This means you can use variables before they're declared.",
+    "domains": ["JavaScript"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Interface",
+    "definition": "A TypeScript construct that defines the shape of an object. It specifies the properties and methods that an object must have, providing type safety and better IDE support.",
+    "domains": ["TypeScript"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Generic",
+    "definition": "A TypeScript feature that allows you to create reusable components that work with multiple types. Generics provide type variables that can be specified when using the component.",
+    "domains": ["TypeScript"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Type Inference",
+    "definition": "TypeScript's ability to automatically determine the type of a variable based on its value. This allows you to write less code while still maintaining type safety.",
+    "domains": ["TypeScript"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Git",
+    "definition": "A distributed version control system for tracking changes in source code during software development. Git allows multiple developers to work on the same project simultaneously.",
+    "domains": ["Other"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Docker",
+    "definition": "A platform for developing, shipping, and running applications in containers. Docker containers package an application with all its dependencies, ensuring consistency across different environments.",
+    "domains": ["Other"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "CI/CD",
+    "definition": "Continuous Integration/Continuous Deployment - practices that automate the building, testing, and deployment of software. CI/CD pipelines help maintain code quality and speed up releases.",
+    "domains": ["Other"],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  }
+]

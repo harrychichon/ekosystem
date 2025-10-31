@@ -1,0 +1,4257 @@
+[
+  {
+    "term": "package.json",
+    "definition": {
+      "en": "A JSON file that contains metadata about a Node.js project, including dependencies, scripts, and project configuration.",
+      "sv": "En JSON-fil som innehåller metadata om ett Node.js-projekt, inklusive beroenden, skript och projektkonfiguration."
+    },
+    "domains": [
+      "Node.js",
+      "JavaScript",
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "npm install",
+    "definition": {
+      "en": "A command used to install dependencies listed in package.json.",
+      "sv": "Ett kommando som används för att installera beroenden som listas i package.json."
+    },
+    "domains": [
+      "Node.js",
+      "JavaScript",
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "npm init",
+    "definition": {
+      "en": "A command that initializes a new Node.js project and creates a package.json file.",
+      "sv": "Ett kommando som initierar ett nytt Node.js-projekt och skapar en package.json-fil."
+    },
+    "domains": [
+      "Node.js",
+      "JavaScript",
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "dependencies",
+    "definition": {
+      "en": "Packages required for your application to run in production. Listed in package.json under the 'dependencies' field.",
+      "sv": "Paket som krävs för att din applikation ska köras i produktion. Listas i package.json under fältet 'dependencies'."
+    },
+    "domains": [
+      "Node.js",
+      "JavaScript",
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "devDependencies",
+    "definition": {
+      "en": "Packages required only during development, such as testing frameworks, build tools, and linters. Not included in production builds.",
+      "sv": "Paket som endast krävs under utveckling, såsom testramverk, byggverktyg och linters. Inkluderas inte i produktionsbyggen."
+    },
+    "domains": [
+      "Node.js",
+      "JavaScript",
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Promises",
+    "definition": {
+      "en": "Objects representing the eventual completion or failure of an asynchronous operation. Provide a cleaner way to handle asynchronous code than callbacks.",
+      "sv": "Objekt som representerar den slutliga completion eller misslyckandet av en asynkron operation. Ger ett renare sätt att hantera asynkron kod än callbacks."
+    },
+    "domains": [
+      "JavaScript",
+      "Node.js",
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "API",
+    "definition": {
+      "en": "Application Programming Interface - a set of protocols and tools for building software applications. Defines how different software components should interact.",
+      "sv": "Application Programming Interface - en uppsättning protokoll och verktyg för att bygga mjukvaruapplikationer. Definierar hur olika mjukvarukomponenter ska interagera."
+    },
+    "domains": [
+      "General",
+      "Backend",
+      "Node.js"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Express",
+    "definition": {
+      "en": "A minimal and flexible Node.js web application framework that provides a robust set of features for web and mobile applications.",
+      "sv": "Ett minimalt och flexibelt Node.js webbapplikationsramverk som tillhandahåller en robust uppsättning funktioner för webb- och mobilapplikationer."
+    },
+    "domains": [
+      "Node.js",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "E-commerce",
+    "definition": {
+      "en": "Electronic commerce - buying and selling of goods or services over the internet.",
+      "sv": "Elektronisk handel - köp och försäljning av varor eller tjänster över internet."
+    },
+    "domains": [
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Open Source",
+    "definition": {
+      "en": "Software with source code that anyone can inspect, modify, and enhance. Typically distributed under licenses that allow free use and modification.",
+      "sv": "Programvara med källkod som vem som helst kan inspektera, modifiera och förbättra. Vanligtvis distribueras under licenser som tillåter fri användning och modifiering."
+    },
+    "domains": [
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "CMS",
+    "definition": {
+      "en": "Content Management System - software that allows users to create, manage, and modify content on a website without specialized technical knowledge.",
+      "sv": "Content Management System - programvara som tillåter användare att skapa, hantera och modifiera innehåll på en webbplats utan specialiserad teknisk kunskap."
+    },
+    "domains": [
+      "General",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Headless CMS",
+    "definition": {
+      "en": "A content management system that provides content via an API, separating the content management from the presentation layer.",
+      "sv": "Ett innehållshanteringssystem som tillhandahåller innehåll via ett API, som separerar innehållshanteringen från presentationslagret."
+    },
+    "domains": [
+      "General",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "REST",
+    "definition": {
+      "en": "Representational State Transfer - an architectural style for designing networked applications. RESTful APIs use HTTP methods (GET, POST, PUT, DELETE) to perform operations.",
+      "sv": "Representational State Transfer - en arkitekturstil för att designa nätverksapplikationer. RESTful API:er använder HTTP-metoder (GET, POST, PUT, DELETE) för att utföra operationer."
+    },
+    "domains": [
+      "General",
+      "Backend",
+      "Node.js"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "MVC",
+    "definition": {
+      "en": "Model-View-Controller - a software architectural pattern that separates an application into three interconnected components: Model (data), View (UI), and Controller (logic).",
+      "sv": "Model-View-Controller - ett mjukvaruarkitekturmönster som separerar en applikation i tre sammankopplade komponenter: Model (data), View (UI) och Controller (logik)."
+    },
+    "domains": [
+      "General",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "MVVM",
+    "definition": {
+      "en": "Model-View-ViewModel - an architectural pattern that separates development of graphical user interface from business logic.",
+      "sv": "Model-View-ViewModel - ett arkitekturmönster som separerar utveckling av grafiskt användargränssnitt från affärslogik."
+    },
+    "domains": [
+      "General",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Software Architecture Patterns",
+    "definition": {
+      "en": "Reusable solutions to commonly occurring problems in software architecture. Examples include MVC, MVVM, Layered Architecture, and Microservices.",
+      "sv": "Återanvändbara lösningar på vanligt förekommande problem i mjukvaruarkitektur. Exempel inkluderar MVC, MVVM, Lagrad Arkitektur och Mikrotjänster."
+    },
+    "domains": [
+      "General",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Abstraction",
+    "definition": {
+      "en": "The concept of hiding complexity and showing only essential features of an object or system.",
+      "sv": "Konceptet att dölja komplexitet och endast visa essentiella funktioner hos ett objekt eller system."
+    },
+    "domains": [
+      "General",
+      "JavaScript",
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Level of Abstraction",
+    "definition": {
+      "en": "The degree of detail or complexity at which a system is viewed or programmed. Higher levels hide more implementation details.",
+      "sv": "Graden av detalj eller komplexitet som ett system betraktas eller programmeras på. Högre nivåer döljer fler implementeringsdetaljer."
+    },
+    "domains": [
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Deno",
+    "definition": {
+      "en": "A secure runtime for JavaScript and TypeScript, created by the original Node.js creator. Includes built-in TypeScript support and security features.",
+      "sv": "En säker runtime för JavaScript och TypeScript, skapad av Node.js ursprungliga skapare. Inkluderar inbyggd TypeScript-stöd och säkerhetsfunktioner."
+    },
+    "domains": [
+      "Node.js",
+      "JavaScript",
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "ORM",
+    "definition": {
+      "en": "Object-Relational Mapping - a programming technique that converts data between incompatible type systems using object-oriented programming languages.",
+      "sv": "Object-Relational Mapping - en programmeringsteknik som konverterar data mellan inkompatibla typsystem med objektorienterade programmeringsspråk."
+    },
+    "domains": [
+      "Database",
+      "Backend",
+      "Node.js"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "ODM",
+    "definition": {
+      "en": "Object-Document Mapping - similar to ORM but for NoSQL document databases like MongoDB. Maps objects to documents.",
+      "sv": "Object-Document Mapping - liknande ORM men för NoSQL-dokumentdatabaser som MongoDB. Mappar objekt till dokument."
+    },
+    "domains": [
+      "Database",
+      "Backend",
+      "Node.js"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Supabase",
+    "definition": {
+      "en": "An open-source Firebase alternative providing PostgreSQL database, authentication, storage, and real-time subscriptions.",
+      "sv": "En open source-alternativ till Firebase som tillhandahåller PostgreSQL-databas, autentisering, lagring och realtidsabonnemang."
+    },
+    "domains": [
+      "Database",
+      "Backend",
+      "Node.js"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "PostgreSQL",
+    "definition": {
+      "en": "A powerful, open-source relational database management system known for its reliability, feature robustness, and performance.",
+      "sv": "Ett kraftfullt open source relationsdatabashanteringssystem känt för sin pålitlighet, funktionsrobusthet och prestanda."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "NoSQL",
+    "definition": {
+      "en": "A database management system that stores data in a non-relational format, typically using JSON-like documents, key-value pairs, or graph structures.",
+      "sv": "Ett databashanteringssystem som lagrar data i ett icke-relationsformat, vanligtvis med JSON-liknande dokument, nyckel-värde-par eller grafstrukturer."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Mongoose",
+    "definition": {
+      "en": "A MongoDB object modeling tool designed to work in an asynchronous environment. Provides a schema-based solution for modeling application data.",
+      "sv": "Ett MongoDB-objektmodelleringsverktyg designat för att fungera i en asynkron miljö. Tillhandahåller en schemabaserad lösning för modellering av applikationsdata."
+    },
+    "domains": [
+      "Database",
+      "Node.js"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Redis",
+    "definition": {
+      "en": "An in-memory data structure store used as a database, cache, and message broker. Known for its high performance.",
+      "sv": "En in-memory datastrukturstore som används som databas, cache och meddelandemäklare. Känd för sin höga prestanda."
+    },
+    "domains": [
+      "Database",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "SQLite",
+    "definition": {
+      "en": "A C-language library that implements a small, fast, self-contained, high-reliability, full-featured SQL database engine.",
+      "sv": "Ett C-språksbibliotek som implementerar en liten, snabb, självständig, hög pålitlighet, fullt utrustad SQL-databasmotor."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Bun",
+    "definition": {
+      "en": "A fast JavaScript runtime, bundler, test runner, and package manager all-in-one, built with Zig.",
+      "sv": "En snabb JavaScript-runtime, bundler, test runner och pakethanterare allt-i-ett, byggd med Zig."
+    },
+    "domains": [
+      "Node.js",
+      "JavaScript",
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Runtime Environment",
+    "definition": {
+      "en": "The environment in which a program runs, providing services and resources needed for execution. Examples include Node.js, Deno, and Bun.",
+      "sv": "Miljön där ett program körs, som tillhandahåller tjänster och resurser som behövs för körning. Exempel inkluderar Node.js, Deno och Bun."
+    },
+    "domains": [
+      "Node.js",
+      "JavaScript",
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Event Loop",
+    "definition": {
+      "en": "The mechanism that allows Node.js to perform non-blocking I/O operations. It handles asynchronous callbacks and enables Node.js to handle many concurrent operations efficiently.",
+      "sv": "Mekanismen som tillåter Node.js att utföra icke-blockerande I/O-operationer. Den hanterar asynkrona callbacks och gör att Node.js kan hantera många samtidiga operationer effektivt."
+    },
+    "domains": [
+      "Node.js",
+      "JavaScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Asynchronous Programming",
+    "definition": {
+      "en": "A programming paradigm that allows code to run concurrently without blocking the execution thread. Enables non-blocking operations.",
+      "sv": "Ett programmeringsparadigm som tillåter kod att köras samtidigt utan att blockera exekveringstråden. Möjliggör icke-blockerande operationer."
+    },
+    "domains": [
+      "JavaScript",
+      "Node.js",
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Serverless",
+    "definition": {
+      "en": "A cloud computing execution model where the cloud provider manages server infrastructure, and code runs in stateless compute containers triggered by events.",
+      "sv": "En molnberäkningskörningsmodell där molnleverantören hanterar serverinfrastruktur, och kod körs i tillståndslösa beräkningscontainrar som triggas av händelser."
+    },
+    "domains": [
+      "Backend",
+      "DevOps"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Non-blocking I/O",
+    "definition": {
+      "en": "An I/O model where operations don't block the execution thread, allowing other operations to run concurrently. Essential for Node.js performance.",
+      "sv": "En I/O-modell där operationer inte blockerar exekveringstråden, vilket tillåter andra operationer att köras samtidigt. Viktigt för Node.js-prestanda."
+    },
+    "domains": [
+      "Node.js",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Server-Side Rendering",
+    "definition": {
+      "en": "The process of rendering web pages on the server before sending them to the client's browser. Improves initial load time and SEO.",
+      "sv": "Processen att rendera webbsidor på servern innan de skickas till klientens webbläsare. Förbättrar initial laddningstid och SEO."
+    },
+    "domains": [
+      "Backend",
+      "React",
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Static Site Generation",
+    "definition": {
+      "en": "The process of pre-rendering web pages at build time, generating static HTML files. Used by frameworks like Next.js and Gatsby.",
+      "sv": "Processen att förrendera webbsidor vid byggtid, generera statiska HTML-filer. Används av ramverk som Next.js och Gatsby."
+    },
+    "domains": [
+      "React",
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "CommonJS",
+    "definition": {
+      "en": "A module system used in Node.js that uses require() and module.exports. The default module system for Node.js.",
+      "sv": "Ett modulsystem som används i Node.js som använder require() och module.exports. Standardsystemet för Node.js."
+    },
+    "domains": [
+      "Node.js",
+      "JavaScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "ESM",
+    "definition": {
+      "en": "ECMAScript Modules - the official standard module system for JavaScript. Uses import and export statements.",
+      "sv": "ECMAScript Modules - det officiella standardmodulsystemet för JavaScript. Använder import- och export-satser."
+    },
+    "domains": [
+      "JavaScript",
+      "TypeScript",
+      "Node.js"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "WebSocket",
+    "definition": {
+      "en": "A communication protocol that provides full-duplex communication channels over a single TCP connection. Enables real-time communication between client and server.",
+      "sv": "Ett kommunikationsprotokoll som tillhandahåller full-duplex kommunikationskanaler över en enda TCP-anslutning. Möjliggör realtidskommunikation mellan klient och server."
+    },
+    "domains": [
+      "Backend",
+      "Node.js",
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Electron",
+    "definition": {
+      "en": "A framework for building cross-platform desktop applications using web technologies (HTML, CSS, JavaScript). Used by apps like VS Code and Slack.",
+      "sv": "Ett ramverk för att bygga plattformsoberoende skrivbordsapplikationer med webbteknologier (HTML, CSS, JavaScript). Används av appar som VS Code och Slack."
+    },
+    "domains": [
+      "JavaScript",
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "HTTP",
+    "definition": {
+      "en": "Hypertext Transfer Protocol - the foundation protocol for data communication on the web. Defines how messages are formatted and transmitted.",
+      "sv": "Hypertext Transfer Protocol - grundprotokollet för datakommunikation på webben. Definierar hur meddelanden formateras och överförs."
+    },
+    "domains": [
+      "General",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Nodemon",
+    "definition": {
+      "en": "A utility that monitors for file changes and automatically restarts Node.js applications during development.",
+      "sv": "Ett verktyg som övervakar filändringar och automatiskt startar om Node.js-applikationer under utveckling."
+    },
+    "domains": [
+      "Node.js",
+      "DevOps"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Template Engines",
+    "definition": {
+      "en": "Tools that generate HTML markup from templates with dynamic data. Examples include EJS, Handlebars, Pug, and Mustache.",
+      "sv": "Verktyg som genererar HTML-markup från mallar med dynamiska data. Exempel inkluderar EJS, Handlebars, Pug och Mustache."
+    },
+    "domains": [
+      "Node.js",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Nest.js",
+    "definition": {
+      "en": "A progressive Node.js framework for building efficient and scalable server-side applications, heavily inspired by Angular.",
+      "sv": "Ett progressivt Node.js-ramverk för att bygga effektiva och skalningsbara serverapplikationer, starkt inspirerat av Angular."
+    },
+    "domains": [
+      "Node.js",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Middleware",
+    "definition": {
+      "en": "Functions that have access to the request and response objects, and the next middleware function in the application's request-response cycle.",
+      "sv": "Funktioner som har tillgång till request- och response-objekt, och nästa middleware-funktion i applikationens request-response-cykel."
+    },
+    "domains": [
+      "Node.js",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Prisma",
+    "definition": {
+      "en": "A next-generation ORM for Node.js and TypeScript that provides type-safe database access with an intuitive data model.",
+      "sv": "En nästa generations ORM för Node.js och TypeScript som tillhandahåller typsäker databasåtkomst med en intuitiv datamodell."
+    },
+    "domains": [
+      "Database",
+      "Node.js",
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Firebase",
+    "definition": {
+      "en": "A Google platform that provides backend services including database, authentication, hosting, and cloud functions.",
+      "sv": "En Google-plattform som tillhandahåller backendtjänster inklusive databas, autentisering, hosting och molnfunktioner."
+    },
+    "domains": [
+      "Backend",
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Socket.io",
+    "definition": {
+      "en": "A library that enables real-time, bidirectional event-based communication between browser and server. Built on WebSockets.",
+      "sv": "Ett bibliotek som möjliggör realtids, dubbelriktad händelsebaserad kommunikation mellan webbläsare och server. Byggt på WebSockets."
+    },
+    "domains": [
+      "Node.js",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Layered Architecture",
+    "definition": {
+      "en": "An architectural pattern that organizes code into layers, each with specific responsibilities. Common layers include presentation, business logic, and data access.",
+      "sv": "Ett arkitekturmönster som organiserar kod i lager, varje med specifika ansvarsområden. Vanliga lager inkluderar presentation, affärslogik och dataåtkomst."
+    },
+    "domains": [
+      "General",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Sequelize",
+    "definition": {
+      "en": "A promise-based Node.js ORM for PostgreSQL, MySQL, MariaDB, SQLite, and Microsoft SQL Server.",
+      "sv": "Ett promise-baserat Node.js ORM för PostgreSQL, MySQL, MariaDB, SQLite och Microsoft SQL Server."
+    },
+    "domains": [
+      "Database",
+      "Node.js"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "JSON Web Token",
+    "definition": {
+      "en": "A compact, URL-safe means of representing claims to be transferred between two parties. Commonly used for authentication.",
+      "sv": "Ett kompakt, URL-säkert sätt att representera anspråk som ska överföras mellan två parter. Vanligtvis används för autentisering."
+    },
+    "domains": [
+      "Backend",
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "TypeORM",
+    "definition": {
+      "en": "An ORM that can run in Node.js and supports TypeScript. Works with MySQL, PostgreSQL, MariaDB, SQLite, and more.",
+      "sv": "En ORM som kan köras i Node.js och stödjer TypeScript. Fungerar med MySQL, PostgreSQL, MariaDB, SQLite och mer."
+    },
+    "domains": [
+      "Database",
+      "TypeScript",
+      "Node.js"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Drizzle ORM",
+    "definition": {
+      "en": "A lightweight and performant TypeScript ORM with developer experience in mind. Focuses on type safety and SQL-like syntax.",
+      "sv": "En lättviktig och prestanda TypeScript ORM med utvecklarupplevelse i åtanke. Fokuserar på typsäkerhet och SQL-liknande syntax."
+    },
+    "domains": [
+      "Database",
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Hono",
+    "definition": {
+      "en": "An ultrafast web framework for the Edge, designed for modern JavaScript runtimes. Built for speed and simplicity.",
+      "sv": "Ett ultra snabbt webbramverk för Edge, designat för moderna JavaScript-runtime. Byggt för hastighet och enkelhet."
+    },
+    "domains": [
+      "Node.js",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Knex.js",
+    "definition": {
+      "en": "A SQL query builder for JavaScript, designed to be flexible, portable, and fun to use. Supports multiple database systems.",
+      "sv": "En SQL-frågebuilder för JavaScript, designad för att vara flexibel, portabel och kul att använda. Stöder flera databassystem."
+    },
+    "domains": [
+      "Database",
+      "Node.js"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "MySQL2",
+    "definition": {
+      "en": "A MySQL client for Node.js with focus on performance. Supports prepared statements, non-UTF8 encodings, and binary logging.",
+      "sv": "En MySQL-klient för Node.js med fokus på prestanda. Stöder förberedda uttalanden, icke-UTF8-kodningar och binär loggning."
+    },
+    "domains": [
+      "Database",
+      "Node.js"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Swagger",
+    "definition": {
+      "en": "A set of open-source tools for designing, building, and documenting RESTful APIs. Now known as OpenAPI.",
+      "sv": "En uppsättning open source-verktyg för att designa, bygga och dokumentera RESTful API:er. Nu känd som OpenAPI."
+    },
+    "domains": [
+      "Backend",
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Pino",
+    "definition": {
+      "en": "A very fast JSON logger for Node.js. One of the fastest JSON loggers available.",
+      "sv": "En mycket snabb JSON-loggar för Node.js. En av de snabbaste JSON-loggarna tillgängliga."
+    },
+    "domains": [
+      "Node.js",
+      "DevOps"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Zod",
+    "definition": {
+      "en": "A TypeScript-first schema validation library. Provides runtime type checking and validation.",
+      "sv": "Ett TypeScript-först schema-valideringsbibliotek. Tillhandahåller runtime-typkontroll och validering."
+    },
+    "domains": [
+      "TypeScript",
+      "Node.js"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "DBMS",
+    "definition": {
+      "en": "Database Management System - software that manages databases, providing an interface for users to interact with data.",
+      "sv": "Databashanteringssystem - programvara som hanterar databaser, tillhandahåller ett gränssnitt för användare att interagera med data."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "RDBMS",
+    "definition": {
+      "en": "Relational Database Management System - a database system that stores data in tables with relationships between them. Examples include MySQL, PostgreSQL.",
+      "sv": "Relationsdatabashanteringssystem - ett databassystem som lagrar data i tabeller med relationer mellan dem. Exempel inkluderar MySQL, PostgreSQL."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "MySQL",
+    "definition": {
+      "en": "An open-source relational database management system. One of the most popular databases for web applications.",
+      "sv": "Ett open source relationsdatabashanteringssystem. En av de mest populära databaserna för webbapplikationer."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Database",
+    "definition": {
+      "en": "An organized collection of data stored and accessed electronically. Can be relational or non-relational.",
+      "sv": "En organiserad samling data som lagras och nås elektroniskt. Kan vara relations- eller icke-relationsdatabas."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Database Manager",
+    "definition": {
+      "en": "Software used to manage databases, providing tools for creating, modifying, and querying data.",
+      "sv": "Programvara som används för att hantera databaser, tillhandahåller verktyg för att skapa, modifiera och fråga data."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "SaaS",
+    "definition": {
+      "en": "Software as a Service - a cloud computing model where software is provided over the internet on a subscription basis.",
+      "sv": "Software as a Service - en molnberäkningsmodell där programvara tillhandahålls över internet på prenumerationsbasis."
+    },
+    "domains": [
+      "General",
+      "DevOps"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "PaaS",
+    "definition": {
+      "en": "Platform as a Service - a cloud computing model that provides a platform allowing customers to develop, run, and manage applications.",
+      "sv": "Platform as a Service - en molnberäkningsmodell som tillhandahåller en plattform som tillåter kunder att utveckla, köra och hantera applikationer."
+    },
+    "domains": [
+      "General",
+      "DevOps"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Normalization",
+    "definition": {
+      "en": "The process of organizing data in a database to reduce redundancy and dependency. It involves dividing large tables into smaller, related tables.",
+      "sv": "Processen att organisera data i en databas för att minska redundans och beroende. Det innebär att dela upp stora tabeller i mindre, relaterade tabeller."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Denormalization",
+    "definition": {
+      "en": "The process of adding redundant data to improve read performance in a database. Sometimes necessary to optimize queries.",
+      "sv": "Processen att lägga till redundanta data för att förbättra läsningsprestanda i en databas. Ibland nödvändigt för att optimera frågor."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Atomicity",
+    "definition": {
+      "en": "A property of database transactions where all operations succeed or all fail together. Part of ACID properties.",
+      "sv": "En egenskap hos databastransaktioner där alla operationer lyckas eller alla misslyckas tillsammans. Del av ACID-egenskaper."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Maintainability",
+    "definition": {
+      "en": "The ease with which software can be modified to correct faults, improve performance, or adapt to a changed environment.",
+      "sv": "Den lätthet med vilken programvara kan modifieras för att korrigera fel, förbättra prestanda eller anpassa sig till en förändrad miljö."
+    },
+    "domains": [
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Scalability",
+    "definition": {
+      "en": "The capability of a system to handle a growing amount of work by adding resources. Can be horizontal (more servers) or vertical (more powerful servers).",
+      "sv": "Systemets förmåga att hantera en växande mängd arbete genom att lägga till resurser. Kan vara horisontell (fler servrar) eller vertikal (kraftfullare servrar)."
+    },
+    "domains": [
+      "General",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Data Integrity",
+    "definition": {
+      "en": "The accuracy, consistency, and reliability of data throughout its lifecycle. Ensured through constraints, validation, and proper design.",
+      "sv": "Noggrannheten, konsistensen och tillförlitligheten hos data genom hela dess livscykel. Säkerställs genom begränsningar, validering och korrekt design."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "LAMP Stack",
+    "definition": {
+      "en": "Linux, Apache, MySQL, PHP/Python/Perl - a popular open-source web development stack. Alternatives include MEAN (MongoDB, Express, Angular, Node.js) and MERN (MongoDB, Express, React, Node.js).",
+      "sv": "Linux, Apache, MySQL, PHP/Python/Perl - en populär open source webbutvecklingsstack. Alternativ inkluderar MEAN (MongoDB, Express, Angular, Node.js) och MERN (MongoDB, Express, React, Node.js)."
+    },
+    "domains": [
+      "General",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Integration",
+    "definition": {
+      "en": "In software development, the process of combining different software components or systems to work together. Examples include API integration, database integration, and third-party service integration.",
+      "sv": "Inom mjukvaruutveckling, processen att kombinera olika programvarukomponenter eller system för att fungera tillsammans. Exempel inkluderar API-integration, databasintegration och integration av tredjepartstjänster."
+    },
+    "domains": [
+      "General",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "OAuth",
+    "definition": {
+      "en": "An open standard for access delegation, commonly used for token-based authentication. Allows users to grant limited access to their resources.",
+      "sv": "En öppen standard för åtkomstdelegering, vanligtvis används för token-baserad autentisering. Tillåter användare att bevilja begränsad åtkomst till sina resurser."
+    },
+    "domains": [
+      "Backend",
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "OpenID Connect",
+    "definition": {
+      "en": "An authentication layer built on top of OAuth 2.0. Provides identity verification and user authentication.",
+      "sv": "Ett autentiseringslager byggt ovanpå OAuth 2.0. Tillhandahåller identitetsverifiering och användarautentisering."
+    },
+    "domains": [
+      "Backend",
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Docker",
+    "definition": {
+      "en": "A platform for developing, shipping, and running applications in containers. Docker containers package an application with all its dependencies, ensuring consistency across different environments.",
+      "sv": "En plattform för att utveckla, leverera och köra applikationer i containrar. Docker-containrar paketerar en applikation med alla dess beroenden, säkerställer konsistens över olika miljöer."
+    },
+    "domains": [
+      "DevOps",
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Kubernetes",
+    "definition": {
+      "en": "An open-source container orchestration platform for automating deployment, scaling, and management of containerized applications.",
+      "sv": "En open source containerorkestreringplattform för att automatisera deployment, skalning och hantering av containeriserade applikationer."
+    },
+    "domains": [
+      "DevOps"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Heroku",
+    "definition": {
+      "en": "A cloud platform as a service (PaaS) that supports several programming languages. Popular for deploying web applications.",
+      "sv": "En molnplattform som en tjänst (PaaS) som stödjer flera programmeringsspråk. Populär för att distribuera webbapplikationer."
+    },
+    "domains": [
+      "DevOps"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Stripe",
+    "definition": {
+      "en": "A payment processing platform that allows businesses to accept payments online. Provides APIs for payment processing.",
+      "sv": "En betalningsprocessplattform som tillåter företag att acceptera betalningar online. Tillhandahåller API:er för betalningsprocessning."
+    },
+    "domains": [
+      "Backend",
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "SOA",
+    "definition": {
+      "en": "Service-Oriented Architecture - an architectural pattern where services are provided to other components via a communication protocol over a network.",
+      "sv": "Service-Oriented Architecture - ett arkitekturmönster där tjänster tillhandahålls till andra komponenter via ett kommunikationsprotokoll över ett nätverk."
+    },
+    "domains": [
+      "General",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "TDD",
+    "definition": {
+      "en": "Test-Driven Development - a software development approach where tests are written before the code. The cycle is: Red, Green, Refactor.",
+      "sv": "Test-Driven Development - en mjukvaruutvecklingsmetod där tester skrivs före koden. Cykeln är: Röd, Grön, Refaktorisera."
+    },
+    "domains": [
+      "Testing",
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "CI/CD",
+    "definition": {
+      "en": "Continuous Integration/Continuous Deployment - practices that automate the building, testing, and deployment of software. CI/CD pipelines help maintain code quality and speed up releases.",
+      "sv": "Continuous Integration/Continuous Deployment - metoder som automatiserar byggning, testning och distribution av programvara. CI/CD-pipelines hjälper till att upprätthålla kodkvalitet och snabba upp releaser."
+    },
+    "domains": [
+      "DevOps",
+      "Testing"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "JOIN",
+    "definition": {
+      "en": "A SQL operation that combines rows from two or more tables based on a related column between them. Types include INNER JOIN, LEFT JOIN, RIGHT JOIN, and FULL JOIN.",
+      "sv": "En SQL-operation som kombinerar rader från två eller fler tabeller baserat på en relaterad kolumn mellan dem. Typer inkluderar INNER JOIN, LEFT JOIN, RIGHT JOIN och FULL JOIN."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Aggregate Functions",
+    "definition": {
+      "en": "SQL functions that perform calculations on a set of values and return a single value. Examples include COUNT, SUM, AVG, MAX, MIN. Used in GROUP BY clauses.",
+      "sv": "SQL-funktioner som utför beräkningar på en uppsättning värden och returnerar ett enda värde. Exempel inkluderar COUNT, SUM, AVG, MAX, MIN. Används i GROUP BY-satser."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "DDL",
+    "definition": {
+      "en": "Data Definition Language - SQL commands used to define database structure. Examples include CREATE, ALTER, DROP.",
+      "sv": "Data Definition Language - SQL-kommandon som används för att definiera databasstruktur. Exempel inkluderar CREATE, ALTER, DROP."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "DML",
+    "definition": {
+      "en": "Data Manipulation Language - SQL commands used to manipulate data. Examples include SELECT, INSERT, UPDATE, DELETE.",
+      "sv": "Data Manipulation Language - SQL-kommandon som används för att manipulera data. Exempel inkluderar SELECT, INSERT, UPDATE, DELETE."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Constraints",
+    "definition": {
+      "en": "Rules enforced on data columns in a database to ensure data integrity. Examples include PRIMARY KEY, FOREIGN KEY, UNIQUE, NOT NULL.",
+      "sv": "Regler som tillämpas på datakolumner i en databas för att säkerställa dataintegritet. Exempel inkluderar PRIMARY KEY, FOREIGN KEY, UNIQUE, NOT NULL."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Subqueries",
+    "definition": {
+      "en": "A query nested inside another query. Can be used in SELECT, FROM, WHERE, or HAVING clauses.",
+      "sv": "En fråga kapslad inuti en annan fråga. Kan användas i SELECT, FROM, WHERE eller HAVING-satser."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Stored Procedures",
+    "definition": {
+      "en": "Precompiled SQL code stored in the database that can be called repeatedly. Improves performance and security.",
+      "sv": "Förkompilerad SQL-kod som lagras i databasen och kan anropas upprepade gånger. Förbättrar prestanda och säkerhet."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Index",
+    "definition": {
+      "en": "A database structure that improves the speed of data retrieval operations. An index creates an entry for each value in the indexed column, allowing faster lookups.",
+      "sv": "En databasstruktur som förbättrar hastigheten för databearbetningsoperationer. Ett index skapar en post för varje värde i den indexerade kolumnen, vilket möjliggör snabbare uppslagningar."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "MongoDB",
+    "definition": {
+      "en": "A NoSQL document database that stores data in flexible, JSON-like documents. Popular for its flexibility and scalability.",
+      "sv": "En NoSQL-dokumentdatabas som lagrar data i flexibla, JSON-liknande dokument. Populär för sin flexibilitet och skalbarhet."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Agile",
+    "definition": {
+      "en": "A software development methodology that emphasizes iterative development, collaboration, and adaptability to change. Values individuals and interactions over processes and tools.",
+      "sv": "En mjukvaruutvecklingsmetodik som betonar iterativ utveckling, samarbete och anpassningsförmåga till förändring. Värderar individer och interaktioner över processer och verktyg."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Scrum",
+    "definition": {
+      "en": "An Agile framework for managing product development. Uses sprints, roles (Product Owner, Scrum Master, Development Team), and ceremonies (Sprint Planning, Daily Standup, Sprint Review, Retrospective).",
+      "sv": "Ett Agile-ramverk för att hantera produktutveckling. Använder sprints, roller (Product Owner, Scrum Master, Development Team) och ceremonier (Sprint Planning, Daily Standup, Sprint Review, Retrospective)."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Kanban",
+    "definition": {
+      "en": "A visual workflow management method that uses cards and columns to represent work items and their status. Focuses on continuous delivery and limiting work in progress.",
+      "sv": "En visuell arbetsflödeshanteringsmetod som använder kort och kolumner för att representera arbetsuppgifter och deras status. Fokuserar på kontinuerlig leverans och begränsning av pågående arbete."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Product Owner",
+    "definition": {
+      "en": "A Scrum role responsible for maximizing the value of the product and managing the Product Backlog. Represents stakeholders' interests.",
+      "sv": "En Scrum-roll som ansvarar för att maximera produktens värde och hantera Product Backlog. Representerar intressenternas intressen."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Scrum Master",
+    "definition": {
+      "en": "A Scrum role responsible for ensuring the team follows Scrum practices and removing impediments. Acts as a servant-leader.",
+      "sv": "En Scrum-roll som ansvarar för att säkerställa att teamet följer Scrum-praktiker och tar bort hinder. Fungerar som en servant-leader."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Sprint",
+    "definition": {
+      "en": "A time-boxed iteration in Scrum, typically 1-4 weeks long, during which a potentially shippable product increment is created.",
+      "sv": "En tidsbegränsad iteration i Scrum, vanligtvis 1-4 veckor lång, under vilken en potentiellt leveransbar produktökning skapas."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "User Story",
+    "definition": {
+      "en": "A simple description of a feature from the perspective of the end user. Format: 'As a [type of user], I want [goal] so that [benefit].'",
+      "sv": "En enkel beskrivning av en funktion ur slutanvändarens perspektiv. Format: 'Som en [typ av användare] vill jag [mål] så att [fördel].'"
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Component",
+    "definition": {
+      "en": "A reusable building block in React applications. Components are JavaScript functions that return JSX to describe what should appear on screen.",
+      "sv": "En återanvändbar byggsten i React-applikationer. Komponenter är JavaScript-funktioner som returnerar JSX för att beskriva vad som ska visas på skärmen."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "JSX",
+    "definition": {
+      "en": "JavaScript XML - a syntax extension that allows you to write HTML-like code in JavaScript. Used in React to describe what the UI should look like.",
+      "sv": "JavaScript XML - en syntaxförlängning som låter dig skriva HTML-liknande kod i JavaScript. Används i React för att beskriva hur UI:et ska se ut."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Props",
+    "definition": {
+      "en": "Short for properties - data passed from parent components to child components in React. Props are read-only and help make components reusable.",
+      "sv": "Förkortning för properties - data som skickas från föräldrakomponenter till barnkomponenter i React. Props är skrivskyddade och hjälper till att göra komponenter återanvändbara."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Prop Drilling",
+    "definition": {
+      "en": "The process of passing props through multiple levels of components, even when intermediate components don't need them. Can be solved with Context API or state management.",
+      "sv": "Processen att skicka props genom flera nivåer av komponenter, även när mellanliggande komponenter inte behöver dem. Kan lösas med Context API eller state management."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Virtual DOM",
+    "definition": {
+      "en": "A programming concept where a virtual representation of the UI is kept in memory and synced with the real DOM by React. This improves performance by minimizing direct DOM manipulation.",
+      "sv": "Ett programmeringskoncept där en virtuell representation av UI:et hålls i minnet och synkas med det verkliga DOM:et av React. Detta förbättrar prestanda genom att minimera direkt DOM-manipulation."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "useState",
+    "definition": {
+      "en": "A React Hook that allows you to add state to functional components. Returns an array with the current state value and a function to update it.",
+      "sv": "En React Hook som låter dig lägga till state till funktionella komponenter. Returnerar en array med det aktuella state-värdet och en funktion för att uppdatera det."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "useEffect",
+    "definition": {
+      "en": "A React Hook that lets you perform side effects in functional components. Replaces componentDidMount, componentDidUpdate, and componentWillUnmount.",
+      "sv": "En React Hook som låter dig utföra sidoeffekter i funktionella komponenter. Ersätter componentDidMount, componentDidUpdate och componentWillUnmount."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Next.js",
+    "definition": {
+      "en": "A React framework for production that provides server-side rendering, static site generation, and API routes. Built by Vercel.",
+      "sv": "Ett React-ramverk för produktion som tillhandahåller server-side rendering, static site generation och API-routes. Byggt av Vercel."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Redux",
+    "definition": {
+      "en": "A predictable state container for JavaScript applications. Popular for managing global application state in React applications.",
+      "sv": "En förutsägbar state-container för JavaScript-applikationer. Populär för att hantera global applikationsstate i React-applikationer."
+    },
+    "domains": [
+      "React",
+      "JavaScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Type Alias",
+    "definition": {
+      "en": "A TypeScript feature that creates a new name for a type. Useful for creating more readable and reusable type definitions.",
+      "sv": "En TypeScript-funktion som skapar ett nytt namn för en typ. Användbart för att skapa mer läsbara och återanvändbara typedefinitioner."
+    },
+    "domains": [
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Union Type",
+    "definition": {
+      "en": "A TypeScript type that represents a value that can be one of several types. Created using the pipe operator (|).",
+      "sv": "En TypeScript-typ som representerar ett värde som kan vara en av flera typer. Skapas med pipe-operatorn (|)."
+    },
+    "domains": [
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Tuple",
+    "definition": {
+      "en": "A TypeScript type that represents an array with a fixed number of elements, where each element can have a different type.",
+      "sv": "En TypeScript-typ som representerar en array med ett fast antal element, där varje element kan ha en annan typ."
+    },
+    "domains": [
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Enum",
+    "definition": {
+      "en": "A TypeScript feature that defines a set of named constants. Makes code more readable and maintainable.",
+      "sv": "En TypeScript-funktion som definierar en uppsättning namngivna konstanter. Gör koden mer läsbar och underhållbar."
+    },
+    "domains": [
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Type Narrowing",
+    "definition": {
+      "en": "The process of reducing a variable's type from a broader type to a more specific type. TypeScript uses control flow analysis to narrow types.",
+      "sv": "Processen att minska en variabels typ från en bredare typ till en mer specifik typ. TypeScript använder kontrollflödesanalys för att begränsa typer."
+    },
+    "domains": [
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Type Assertion",
+    "definition": {
+      "en": "A way to tell TypeScript the type of a value when you know more about it than TypeScript can infer. Uses 'as' keyword or angle bracket syntax.",
+      "sv": "Ett sätt att berätta för TypeScript typen av ett värde när du vet mer om det än TypeScript kan härleda. Använder 'as'-nyckelordet eller vinkelfäste-syntax."
+    },
+    "domains": [
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Callback",
+    "definition": {
+      "en": "A function passed as an argument to another function, to be executed later. Common in asynchronous JavaScript programming.",
+      "sv": "En funktion som skickas som ett argument till en annan funktion, för att exekveras senare. Vanligt i asynkron JavaScript-programmering."
+    },
+    "domains": [
+      "JavaScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Callback Hell",
+    "definition": {
+      "en": "A situation where multiple nested callbacks make code difficult to read and maintain. Solved using Promises or async/await.",
+      "sv": "En situation där flera kapslade callbacks gör koden svår att läsa och underhålla. Lösas med Promises eller async/await."
+    },
+    "domains": [
+      "JavaScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Closure",
+    "definition": {
+      "en": "A JavaScript feature where an inner function has access to variables in its outer (enclosing) function's scope, even after the outer function has returned. Closures are created every time a function is created.",
+      "sv": "En JavaScript-funktion där en inre funktion har tillgång till variabler i sin yttre (omslutande) funktions omfattning, även efter att den yttre funktionen har returnerats. Closures skapas varje gång en funktion skapas."
+    },
+    "domains": [
+      "JavaScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Hoisting",
+    "definition": {
+      "en": "A JavaScript behavior where variable and function declarations are moved to the top of their scope before code execution. This means you can use variables before they're declared.",
+      "sv": "En JavaScript-beteende där variabel- och funktionsdeklarationer flyttas till toppen av sin omfattning före kodexekvering. Det betyder att du kan använda variabler innan de deklareras."
+    },
+    "domains": [
+      "JavaScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "CRUD",
+    "definition": {
+      "en": "Create, Read, Update, Delete - the four basic operations for persistent storage. Most applications perform these operations on data.",
+      "sv": "Create, Read, Update, Delete - de fyra grundläggande operationerna för persistent lagring. De flesta applikationer utför dessa operationer på data."
+    },
+    "domains": [
+      "General",
+      "Database",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "CORS",
+    "definition": {
+      "en": "Cross-Origin Resource Sharing - a security feature that allows web pages to request resources from a different domain. Browsers enforce CORS policies.",
+      "sv": "Cross-Origin Resource Sharing - en säkerhetsfunktion som tillåter webbsidor att begära resurser från en annan domän. Webbläsare verkställer CORS-policyer."
+    },
+    "domains": [
+      "General",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Vite",
+    "definition": {
+      "en": "A next-generation frontend build tool that provides fast hot module replacement and optimized production builds.",
+      "sv": "Ett nästa generations frontend-byggverktyg som tillhandahåller snabb hot module replacement och optimerade produktionsbyggen."
+    },
+    "domains": [
+      "JavaScript",
+      "TypeScript",
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Bundler",
+    "definition": {
+      "en": "A tool that combines multiple JavaScript files and their dependencies into a single file or a few files for efficient loading. Examples include Webpack, Vite, and Rollup.",
+      "sv": "Ett verktyg som kombinerar flera JavaScript-filer och deras beroenden till en enda fil eller några filer för effektiv laddning. Exempel inkluderar Webpack, Vite och Rollup."
+    },
+    "domains": [
+      "JavaScript",
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Webpack",
+    "definition": {
+      "en": "A popular JavaScript module bundler that bundles modules and assets for web applications. Highly configurable and extensible.",
+      "sv": "En populär JavaScript-modulbundler som paketerar moduler och tillgångar för webbapplikationer. Mycket konfigurerbar och utbyggbar."
+    },
+    "domains": [
+      "JavaScript",
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "ESLint",
+    "definition": {
+      "en": "A tool for identifying and reporting on patterns in JavaScript code. Helps maintain code quality and consistency.",
+      "sv": "Ett verktyg för att identifiera och rapportera mönster i JavaScript-kod. Hjälper till att upprätthålla kodkvalitet och konsistens."
+    },
+    "domains": [
+      "JavaScript",
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Prettier",
+    "definition": {
+      "en": "An opinionated code formatter that enforces a consistent style across your codebase. Works with many languages including JavaScript, TypeScript, and CSS.",
+      "sv": "En åsiktsbaserad kodformaterare som verkställer en konsekvent stil i din kodbas. Fungerar med många språk inklusive JavaScript, TypeScript och CSS."
+    },
+    "domains": [
+      "JavaScript",
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "tsconfig.json",
+    "definition": {
+      "en": "A configuration file for TypeScript projects that specifies compiler options and which files to include.",
+      "sv": "En konfigurationsfil för TypeScript-projekt som anger kompileringsalternativ och vilka filer som ska inkluderas."
+    },
+    "domains": [
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Axios",
+    "definition": {
+      "en": "A popular JavaScript library for making HTTP requests. Works in both browser and Node.js environments. Provides a promise-based API.",
+      "sv": "Ett populärt JavaScript-bibliotek för att göra HTTP-begäranden. Fungerar i både webbläsare och Node.js-miljöer. Tillhandahåller ett promise-baserat API."
+    },
+    "domains": [
+      "JavaScript",
+      "Node.js"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Postman",
+    "definition": {
+      "en": "A popular tool for testing APIs. Allows you to send HTTP requests, view responses, and create collections of API calls.",
+      "sv": "Ett populärt verktyg för att testa API:er. Låter dig skicka HTTP-begäranden, visa svar och skapa samlingar av API-anrop."
+    },
+    "domains": [
+      "General",
+      "Backend",
+      "Testing"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "React Native",
+    "definition": {
+      "en": "A framework for building native mobile applications using React. Allows you to write code once and deploy to both iOS and Android.",
+      "sv": "Ett ramverk för att bygga inbyggda mobilapplikationer med React. Låter dig skriva kod en gång och distribuera till både iOS och Android."
+    },
+    "domains": [
+      "React Native"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Tailwind CSS",
+    "definition": {
+      "en": "A utility-first CSS framework that provides low-level utility classes to build custom designs. Highly customizable and promotes rapid UI development.",
+      "sv": "Ett utility-first CSS-ramverk som tillhandahåller lågnivåverktygsklasser för att bygga anpassade design. Mycket anpassningsbart och främjar snabb UI-utveckling."
+    },
+    "domains": [
+      "Tailwind CSS",
+      "CSS"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "CSS",
+    "definition": {
+      "en": "Cascading Style Sheets - a stylesheet language used to describe the presentation of a document written in HTML or XML. Controls layout, colors, fonts, and other visual aspects.",
+      "sv": "Cascading Style Sheets - ett stylesheet-språk som används för att beskriva presentationen av ett dokument skrivet i HTML eller XML. Kontrollerar layout, färger, typsnitt och andra visuella aspekter."
+    },
+    "domains": [
+      "CSS"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "SASS",
+    "definition": {
+      "en": "Syntactically Awesome Style Sheets - a CSS preprocessor that adds features like variables, nesting, mixins, and functions to CSS.",
+      "sv": "Syntactically Awesome Style Sheets - en CSS-preprocessor som lägger till funktioner som variabler, nesting, mixins och funktioner till CSS."
+    },
+    "domains": [
+      "SASS",
+      "CSS"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "SCSS",
+    "definition": {
+      "en": "Sassy CSS - a syntax of SASS that uses curly braces and semicolons, making it more similar to regular CSS.",
+      "sv": "Sassy CSS - en syntax av SASS som använder krullparenteser och semikolon, vilket gör det mer likt vanlig CSS."
+    },
+    "domains": [
+      "SASS",
+      "CSS"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "JavaScript",
+    "definition": {
+      "en": "A high-level, interpreted programming language that is one of the core technologies of the World Wide Web. Enables interactive web pages and is essential for web development.",
+      "sv": "Ett högnivå, tolkat programmeringsspråk som är en av kärnteknologierna på World Wide Web. Möjliggör interaktiva webbsidor och är viktigt för webbutveckling."
+    },
+    "domains": [
+      "JavaScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "UX",
+    "definition": {
+      "en": "User Experience - the overall experience a user has when interacting with a product or service. Focuses on usability, accessibility, and enjoyment.",
+      "sv": "User Experience - den övergripande upplevelsen en användare har när de interagerar med en produkt eller tjänst. Fokuserar på användbarhet, tillgänglighet och njutning."
+    },
+    "domains": [
+      "UX/UI"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "UI",
+    "definition": {
+      "en": "User Interface - the visual and interactive elements of a product that users interact with. Includes buttons, forms, navigation, and layout.",
+      "sv": "User Interface - de visuella och interaktiva elementen i en produkt som användare interagerar med. Inkluderar knappar, formulär, navigering och layout."
+    },
+    "domains": [
+      "UX/UI"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Sails.js",
+    "definition": {
+      "en": "A MVC web framework for Node.js that makes it easy to build custom, enterprise-grade Node.js apps.",
+      "sv": "Ett MVC-webbramverk för Node.js som gör det enkelt att bygga anpassade, företagsnivå Node.js-appar."
+    },
+    "domains": [
+      "Node.js",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Koa.js",
+    "definition": {
+      "en": "A modern, smaller, more expressive web framework for Node.js. Uses async functions to eliminate callback hell.",
+      "sv": "Ett modernt, mindre, mer uttrycksfullt webbramverk för Node.js. Använder async-funktioner för att eliminera callback hell."
+    },
+    "domains": [
+      "Node.js",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Meteor.js",
+    "definition": {
+      "en": "A full-stack JavaScript platform for building web and mobile applications. Features real-time data synchronization.",
+      "sv": "En full-stack JavaScript-plattform för att bygga webb- och mobilapplikationer. Funktioner för realtidsdatasynkronisering."
+    },
+    "domains": [
+      "Node.js",
+      "Backend",
+      "JavaScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Hapi.js",
+    "definition": {
+      "en": "A rich framework for building applications and services. Enables developers to focus on writing reusable application logic.",
+      "sv": "Ett omfattande ramverk för att bygga applikationer och tjänster. Möjliggör för utvecklare att fokusera på att skriva återanvändbar applikationslogik."
+    },
+    "domains": [
+      "Node.js",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Fastify",
+    "definition": {
+      "en": "A fast and low overhead web framework for Node.js. Focuses on performance and developer experience.",
+      "sv": "Ett snabbt och låg overhead webbramverk för Node.js. Fokuserar på prestanda och utvecklarupplevelse."
+    },
+    "domains": [
+      "Node.js",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Adonis.js",
+    "definition": {
+      "en": "A Node.js MVC framework that provides a stable ecosystem for writing server-side web applications.",
+      "sv": "Ett Node.js MVC-ramverk som tillhandahåller ett stabilt ekosystem för att skriva server-side webbapplikationer."
+    },
+    "domains": [
+      "Node.js",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "LoopBack",
+    "definition": {
+      "en": "A highly extensible Node.js framework for building APIs and microservices. Built on Express.",
+      "sv": "Ett mycket utbyggbart Node.js-ramverk för att bygga API:er och mikrotjänster. Byggt på Express."
+    },
+    "domains": [
+      "Node.js",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Restify",
+    "definition": {
+      "en": "A Node.js web service framework optimized for building semantically correct RESTful web services.",
+      "sv": "Ett Node.js-webbtjänstramverk optimerat för att bygga semantiskt korrekta RESTful webbtjänster."
+    },
+    "domains": [
+      "Node.js",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Mustache",
+    "definition": {
+      "en": "A logic-less template syntax. Can be used for HTML, config files, source code - anything. Works with any programming language.",
+      "sv": "En logik-lös templatesyntax. Kan användas för HTML, konfigurationsfiler, källkod - vad som helst. Fungerar med alla programmeringsspråk."
+    },
+    "domains": [
+      "Node.js",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Handlebars",
+    "definition": {
+      "en": "A logic-less templating engine that builds on top of Mustache. Provides the power necessary to build semantic templates.",
+      "sv": "En logik-lös templating-motor som bygger på Mustache. Ger kraften som behövs för att bygga semantiska mallar."
+    },
+    "domains": [
+      "Node.js",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "EJS",
+    "definition": {
+      "en": "Embedded JavaScript templating - a simple templating language that lets you generate HTML markup with plain JavaScript.",
+      "sv": "Embedded JavaScript templating - ett enkelt templatespråk som låter dig generera HTML-markup med vanlig JavaScript."
+    },
+    "domains": [
+      "Node.js",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Pug",
+    "definition": {
+      "en": "A high-performance template engine heavily influenced by Haml. Uses indentation to represent nesting.",
+      "sv": "En högpresterande templating-motor som starkt påverkas av Haml. Använder indrag för att representera nesting."
+    },
+    "domains": [
+      "Node.js",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Nunjucks",
+    "definition": {
+      "en": "A powerful templating engine for JavaScript, inspired by Jinja2. Rich template language with inheritance, asynchronous control, and more.",
+      "sv": "En kraftfull templating-motor för JavaScript, inspirerad av Jinja2. Rikt templatespråk med arv, asynkron kontroll och mer."
+    },
+    "domains": [
+      "Node.js",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Helmet",
+    "definition": {
+      "en": "A collection of middleware functions for Express.js that help secure Express apps by setting various HTTP headers.",
+      "sv": "En samling middleware-funktioner för Express.js som hjälper till att säkra Express-appar genom att ställa in olika HTTP-huvuden."
+    },
+    "domains": [
+      "Node.js",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Morgan",
+    "definition": {
+      "en": "HTTP request logger middleware for Node.js. Used for logging HTTP requests to the console or log files.",
+      "sv": "HTTP-begäran logger middleware för Node.js. Används för att logga HTTP-begäranden till konsolen eller loggfiler."
+    },
+    "domains": [
+      "Node.js",
+      "Backend",
+      "DevOps"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "dotenv",
+    "definition": {
+      "en": "A module that loads environment variables from a .env file into process.env. Keeps sensitive configuration out of code.",
+      "sv": "En modul som laddar miljövariabler från en .env-fil till process.env. Håller känslig konfiguration utanför koden."
+    },
+    "domains": [
+      "Node.js",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Joi",
+    "definition": {
+      "en": "A powerful schema validation library for JavaScript. Most commonly used for validating API data.",
+      "sv": "Ett kraftfullt schema-valideringsbibliotek för JavaScript. Används oftast för att validera API-data."
+    },
+    "domains": [
+      "Node.js",
+      "Backend",
+      "JavaScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Express-Validator",
+    "definition": {
+      "en": "A set of Express.js middlewares that wraps validator.js and express-validator. Provides methods for validating and sanitizing data.",
+      "sv": "En uppsättning Express.js-middlewares som omsluter validator.js och express-validator. Tillhandahåller metoder för att validera och sanera data."
+    },
+    "domains": [
+      "Node.js",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Async.js",
+    "definition": {
+      "en": "A utility module that provides straight-forward, powerful functions for working with asynchronous JavaScript.",
+      "sv": "En verktygsmodul som tillhandahåller raka, kraftfulla funktioner för att arbeta med asynkron JavaScript."
+    },
+    "domains": [
+      "Node.js",
+      "JavaScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "AsyncLocalStorage",
+    "definition": {
+      "en": "A Node.js API that provides asynchronous local storage, similar to thread-local storage in other languages. Useful for request context tracking.",
+      "sv": "Ett Node.js API som tillhandahåller asynkron lokal lagring, liknande tråd-lokal lagring i andra språk. Användbart för request-kontextspårning."
+    },
+    "domains": [
+      "Node.js"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Day.js",
+    "definition": {
+      "en": "A minimalist JavaScript library that parses, validates, manipulates, and displays dates. A lightweight alternative to Moment.js.",
+      "sv": "Ett minimalistiskt JavaScript-bibliotek som parsar, validerar, manipulerar och visar datum. Ett lättviktigt alternativ till Moment.js."
+    },
+    "domains": [
+      "JavaScript",
+      "Node.js"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "PgTyped",
+    "definition": {
+      "en": "A TypeScript library that generates types from PostgreSQL queries. Provides end-to-end type safety for database operations.",
+      "sv": "Ett TypeScript-bibliotek som genererar typer från PostgreSQL-frågor. Tillhandahåller end-to-end typsäkerhet för databasoperationer."
+    },
+    "domains": [
+      "Database",
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "MikroORM",
+    "definition": {
+      "en": "A TypeScript ORM for Node.js based on Data Mapper, Unit of Work and Identity Map patterns. Works with MongoDB, MySQL, PostgreSQL, and SQLite.",
+      "sv": "En TypeScript ORM för Node.js baserad på Data Mapper, Unit of Work och Identity Map-mönster. Fungerar med MongoDB, MySQL, PostgreSQL och SQLite."
+    },
+    "domains": [
+      "Database",
+      "TypeScript",
+      "Node.js"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Neon",
+    "definition": {
+      "en": "A serverless Postgres database platform. Provides PostgreSQL with automatic scaling and branching capabilities.",
+      "sv": "En serverless Postgres-databasplattform. Tillhandahåller PostgreSQL med automatisk skalning och branching-funktioner."
+    },
+    "domains": [
+      "Database",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "PlanetScale",
+    "definition": {
+      "en": "A MySQL-compatible serverless database platform. Features branching, non-blocking schema changes, and infinite scaling.",
+      "sv": "En MySQL-kompatibel serverless databasplattform. Funktioner för branching, icke-blockerande schemaändringar och oändlig skalning."
+    },
+    "domains": [
+      "Database",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Firestore",
+    "definition": {
+      "en": "A flexible, scalable NoSQL cloud database from Firebase for storing and syncing data. Provides real-time updates and offline support.",
+      "sv": "En flexibel, skalbar NoSQL-molndatabas från Firebase för att lagra och synkronisera data. Tillhandahåller realtidsuppdateringar och offline-stöd."
+    },
+    "domains": [
+      "Database",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "CockroachDB",
+    "definition": {
+      "en": "A distributed SQL database built on a transactional and strongly-consistent key-value store. Designed for cloud-native applications.",
+      "sv": "En distribuerad SQL-databas byggd på en transaktionell och starkt konsekvent nyckel-värde-lagring. Designad för moln-native applikationer."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Vercel",
+    "definition": {
+      "en": "A cloud platform for frontend frameworks and static sites. Provides serverless functions, edge network, and deployment automation.",
+      "sv": "En molnplattform för frontend-ramverk och statiska webbplatser. Tillhandahåller serverless-funktioner, edge-nätverk och deploymentsautomatisering."
+    },
+    "domains": [
+      "DevOps",
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "appwrite.io",
+    "definition": {
+      "en": "An open-source backend-as-a-service platform that provides REST APIs for user authentication, databases, storage, and more.",
+      "sv": "En open source backend-as-a-service-plattform som tillhandahåller REST API:er för användarautentisering, databaser, lagring och mer."
+    },
+    "domains": [
+      "Backend",
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "SELECT DISTINCT",
+    "definition": {
+      "en": "A SQL clause that returns only unique values in the result set. Eliminates duplicate rows from the query results.",
+      "sv": "En SQL-sats som returnerar endast unika värden i resultatuppsättningen. Eliminerar dubblettrader från frågeresultaten."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "CREATE INDEX",
+    "definition": {
+      "en": "A SQL statement that creates an index on one or more columns of a table. Improves query performance by allowing faster data retrieval.",
+      "sv": "En SQL-sats som skapar ett index på en eller flera kolumner i en tabell. Förbättrar frågeprestanda genom att möjliggöra snabbare databearbetning."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "WITH",
+    "definition": {
+      "en": "A SQL clause (Common Table Expression) that creates a temporary named result set that exists only within the scope of a single statement.",
+      "sv": "En SQL-sats (Common Table Expression) som skapar en tillfällig namngiven resultatuppsättning som endast finns inom omfattningen av en enda sats."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "BEGIN",
+    "definition": {
+      "en": "A SQL statement that marks the start of a transaction. Used with COMMIT or ROLLBACK to ensure atomicity.",
+      "sv": "En SQL-sats som markerar början av en transaktion. Används med COMMIT eller ROLLBACK för att säkerställa atomicitet."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "END",
+    "definition": {
+      "en": "A SQL statement that marks the end of a transaction block. Often used with BEGIN to create a transaction boundary.",
+      "sv": "En SQL-sats som markerar slutet av ett transaktionsblock. Används ofta med BEGIN för att skapa en transaktionsgräns."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "UNION",
+    "definition": {
+      "en": "A SQL operator that combines the result sets of two or more SELECT statements into a single result set, removing duplicates.",
+      "sv": "En SQL-operator som kombinerar resultatuppsättningarna av två eller fler SELECT-satser till en enda resultatuppsättning, tar bort dubbletter."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "CASE",
+    "definition": {
+      "en": "A SQL expression that provides if-then-else logic in SQL queries. Allows conditional logic within SELECT, WHERE, and other clauses.",
+      "sv": "En SQL-uttryck som tillhandahåller if-then-else-logik i SQL-frågor. Tillåter villkorlig logik inom SELECT, WHERE och andra satser."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "NOT",
+    "definition": {
+      "en": "A SQL logical operator that negates a condition. Returns true if the condition is false, and false if the condition is true.",
+      "sv": "En SQL-logisk operator som negerar ett villkor. Returnerar true om villkoret är false, och false om villkoret är true."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "IF NOT EXISTS",
+    "definition": {
+      "en": "A SQL clause used in CREATE statements to prevent errors if the object already exists. Only creates the object if it doesn't exist.",
+      "sv": "En SQL-sats som används i CREATE-satser för att förhindra fel om objektet redan finns. Skapar endast objektet om det inte finns."
+    },
+    "domains": [
+      "Database"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Blob Storage",
+    "definition": {
+      "en": "A cloud storage service for storing large amounts of unstructured data such as images, videos, documents, or any binary data.",
+      "sv": "En molnlagringstjänst för att lagra stora mängder ostrukturerad data såsom bilder, videor, dokument eller vilken binär data som helst."
+    },
+    "domains": [
+      "Database",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Extreme Programming",
+    "definition": {
+      "en": "An Agile software development methodology that emphasizes technical excellence, frequent releases, and close collaboration. Practices include pair programming and test-driven development.",
+      "sv": "En Agile mjukvaruutvecklingsmetodik som betonar teknisk excellens, frekventa releaser och nära samarbete. Praktiker inkluderar parprogrammering och testdriven utveckling."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "SAFe",
+    "definition": {
+      "en": "Scaled Agile Framework - a framework for applying Agile practices at enterprise scale. Provides guidance for coordinating multiple Agile teams.",
+      "sv": "Scaled Agile Framework - ett ramverk för att tillämpa Agile-praktiker på företagsnivå. Tillhandahåller vägledning för att koordinera flera Agile-team."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Lean Software Development",
+    "definition": {
+      "en": "An Agile methodology that applies lean manufacturing principles to software development. Focuses on eliminating waste and maximizing value.",
+      "sv": "En Agile-metodik som tillämpar lean-tillverkningsprinciper på mjukvaruutveckling. Fokuserar på att eliminera slöseri och maximera värde."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Development Team",
+    "definition": {
+      "en": "In Scrum, the cross-functional group responsible for delivering a potentially releasable product increment at the end of each sprint.",
+      "sv": "I Scrum, den tvärfunktionella gruppen som ansvarar för att leverera en potentiellt släppbar produktökning i slutet av varje sprint."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Stakeholder",
+    "definition": {
+      "en": "Anyone with an interest in the project or product. Can include customers, users, sponsors, and team members.",
+      "sv": "Alla med intresse i projektet eller produkten. Kan inkludera kunder, användare, sponsorer och teammedlemmar."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Sprint Planning",
+    "definition": {
+      "en": "A Scrum ceremony where the team plans the work for the upcoming sprint. Decides what work will be done and how it will be accomplished.",
+      "sv": "En Scrum-ceremoni där teamet planerar arbetet för den kommande sprinten. Bestämmer vilket arbete som ska göras och hur det ska genomföras."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Daily Standup",
+    "definition": {
+      "en": "A short daily meeting (usually 15 minutes) where team members share what they did yesterday, what they'll do today, and any impediments.",
+      "sv": "Ett kort dagligt möte (vanligtvis 15 minuter) där teammedlemmar delar vad de gjorde igår, vad de ska göra idag och eventuella hinder."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Sprint Review",
+    "definition": {
+      "en": "A Scrum ceremony held at the end of a sprint where the team demonstrates completed work to stakeholders and gathers feedback.",
+      "sv": "En Scrum-ceremoni som hålls i slutet av en sprint där teamet demonstrerar slutfört arbete till intressenter och samlar feedback."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Sprint Retrospective",
+    "definition": {
+      "en": "A Scrum ceremony where the team reflects on the sprint and identifies improvements for the next sprint. Focuses on process improvement.",
+      "sv": "En Scrum-ceremoni där teamet reflekterar över sprinten och identifierar förbättringar för nästa sprint. Fokuserar på processförbättring."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Backlog Refinement",
+    "definition": {
+      "en": "The ongoing process of updating and prioritizing the Product Backlog. Ensures backlog items are ready for sprint planning.",
+      "sv": "Den pågående processen att uppdatera och prioritera Product Backlog. Säkerställer att backlogposter är redo för sprintplanering."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Product Backlog",
+    "definition": {
+      "en": "An ordered list of everything that might be needed in the product. Maintained and prioritized by the Product Owner.",
+      "sv": "En ordnad lista över allt som kan behövas i produkten. Underhålls och prioriteras av Product Owner."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Sprint Backlog",
+    "definition": {
+      "en": "The set of Product Backlog items selected for the sprint, plus a plan for delivering them. Owned by the Development Team.",
+      "sv": "Uppsättningen av Product Backlog-poster som valts för sprinten, plus en plan för att leverera dem. Ägs av Development Team."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Definition of Done",
+    "definition": {
+      "en": "A shared understanding of what it means for work to be complete. Ensures quality and consistency across the team.",
+      "sv": "En delad förståelse för vad det betyder att arbetet är klart. Säkerställer kvalitet och konsistens i teamet."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Definition of Ready",
+    "definition": {
+      "en": "Criteria that a Product Backlog item must meet before it can be considered for sprint planning. Ensures items are well-defined.",
+      "sv": "Kriterier som en Product Backlog-post måste uppfylla innan den kan övervägas för sprintplanering. Säkerställer att poster är väldefinierade."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Burndown Chart",
+    "definition": {
+      "en": "A visual representation of work remaining versus time. Used to track sprint progress and predict completion.",
+      "sv": "En visuell representation av återstående arbete mot tid. Används för att spåra sprintframsteg och förutsäga slutförande."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Story Points",
+    "definition": {
+      "en": "A unit of measure for expressing the overall effort required to implement a user story. Relative estimation rather than absolute time.",
+      "sv": "En måttenhet för att uttrycka den totala ansträngningen som krävs för att implementera en user story. Relativ uppskattning snarare än absolut tid."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Planning Poker",
+    "definition": {
+      "en": "A consensus-based estimation technique where team members use cards with story point values to estimate user stories.",
+      "sv": "En konsensus-baserad uppskattningsteknik där teammedlemmar använder kort med story point-värden för att uppskatta user stories."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Velocity",
+    "definition": {
+      "en": "A measure of the amount of work a team can complete in a sprint. Used for forecasting and planning future sprints.",
+      "sv": "Ett mått på mängden arbete ett team kan slutföra i en sprint. Används för prognos och planering av framtida sprints."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Time-boxing",
+    "definition": {
+      "en": "The practice of allocating a fixed time period to an activity. Used in Scrum to limit the duration of events and sprints.",
+      "sv": "Praktiken att allokera en fast tidsperiod till en aktivitet. Används i Scrum för att begränsa varaktigheten av händelser och sprints."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "MVP",
+    "definition": {
+      "en": "Minimum Viable Product - the simplest version of a product that can be released with minimum features to satisfy early adopters and gather feedback.",
+      "sv": "Minimum Viable Product - den enklaste versionen av en produkt som kan släppas med minsta funktioner för att tillfredsställa tidiga användare och samla feedback."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Technical Debt",
+    "definition": {
+      "en": "The implied cost of additional rework caused by choosing an easy solution now instead of a better approach that would take longer.",
+      "sv": "Den implicita kostnaden för ytterligare omarbetning orsakad av att välja en enkel lösning nu istället för en bättre metod som skulle ta längre tid."
+    },
+    "domains": [
+      "Agile",
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Pair Programming",
+    "definition": {
+      "en": "A software development technique where two programmers work together at one workstation. One writes code while the other reviews.",
+      "sv": "En mjukvaruutvecklingsteknik där två programmerare arbetar tillsammans vid en arbetsstation. En skriver kod medan den andra granskar."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Incremental Development",
+    "definition": {
+      "en": "A development approach where features are built and delivered in small increments, allowing for continuous feedback and improvement.",
+      "sv": "En utvecklingsmetod där funktioner byggs och levereras i små inkrement, vilket möjliggör kontinuerlig feedback och förbättring."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Epic",
+    "definition": {
+      "en": "A large user story that cannot be delivered in a single sprint. Usually broken down into smaller user stories.",
+      "sv": "En stor user story som inte kan levereras i en enda sprint. Brukar delas upp i mindre user stories."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Theme",
+    "definition": {
+      "en": "A collection of related user stories or epics that are grouped together to achieve a common goal.",
+      "sv": "En samling relaterade user stories eller epics som grupperas tillsammans för att uppnå ett gemensamt mål."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Acceptance Criteria",
+    "definition": {
+      "en": "Conditions that a user story must satisfy to be accepted by the Product Owner or stakeholders. Define what 'done' means.",
+      "sv": "Villkor som en user story måste uppfylla för att accepteras av Product Owner eller intressenter. Definierar vad 'klar' betyder."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Sprint Goal",
+    "definition": {
+      "en": "A short expression of the purpose of a sprint. Provides focus and coherence to the work done in the sprint.",
+      "sv": "Ett kort uttryck för syftet med en sprint. Ger fokus och sammanhållning till arbetet som görs i sprinten."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Product Vision",
+    "definition": {
+      "en": "A statement that describes the future state of the product. Provides direction and inspiration for the team.",
+      "sv": "Ett uttalande som beskriver produktens framtida tillstånd. Ger riktning och inspiration för teamet."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Release Planning",
+    "definition": {
+      "en": "A long-term planning activity that outlines which features will be included in future releases. Helps coordinate multiple sprints.",
+      "sv": "En långsiktig planeringsaktivitet som skisserar vilka funktioner som kommer att inkluderas i framtida releaser. Hjälper till att koordinera flera sprints."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "MoSCoW",
+    "definition": {
+      "en": "A prioritization technique: Must have, Should have, Could have, Won't have. Helps categorize requirements by importance.",
+      "sv": "En prioriteringsteknik: Must have, Should have, Could have, Won't have. Hjälper till att kategorisera krav efter vikt."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Cross-functional Team",
+    "definition": {
+      "en": "A team with members who have all the skills necessary to deliver a product increment. Reduces dependencies.",
+      "sv": "Ett team med medlemmar som har alla färdigheter som behövs för att leverera en produktökning. Minskar beroenden."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "WIP Limits",
+    "definition": {
+      "en": "Work In Progress Limits - constraints on the number of items that can be in progress simultaneously. Used in Kanban to improve flow.",
+      "sv": "Work In Progress Limits - begränsningar på antalet objekt som kan vara pågående samtidigt. Används i Kanban för att förbättra flödet."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Cycle Time",
+    "definition": {
+      "en": "The time it takes for a work item to go from start to finish. Measures how quickly work flows through the system.",
+      "sv": "Den tid det tar för ett arbetsmoment att gå från start till slut. Mäter hur snabbt arbete flödar genom systemet."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Lead Time",
+    "definition": {
+      "en": "The time from when a work item is requested until it's delivered. Includes waiting time and active work time.",
+      "sv": "Tiden från när ett arbetsmoment begärs tills det levereras. Inkluderar väntetid och aktiv arbetstid."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Refactoring",
+    "definition": {
+      "en": "The process of restructuring existing code without changing its external behavior. Improves code quality and maintainability.",
+      "sv": "Processen att omstrukturera befintlig kod utan att ändra dess externa beteende. Förbättrar kodkvalitet och underhållbarhet."
+    },
+    "domains": [
+      "Agile",
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Code Review",
+    "definition": {
+      "en": "The process of examining code written by another developer. Helps catch bugs, improve code quality, and share knowledge.",
+      "sv": "Processen att granska kod skriven av en annan utvecklare. Hjälper till att fånga buggar, förbättra kodkvalitet och dela kunskap."
+    },
+    "domains": [
+      "Agile",
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Feature Toggle",
+    "definition": {
+      "en": "A technique that allows developers to enable or disable features without deploying new code. Enables safe feature rollouts.",
+      "sv": "En teknik som låter utvecklare aktivera eller inaktivera funktioner utan att distribuera ny kod. Möjliggör säkra funktionslanseringar."
+    },
+    "domains": [
+      "Agile",
+      "DevOps"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Spike",
+    "definition": {
+      "en": "A time-boxed investigation activity used to research a technical approach or reduce uncertainty. Results inform future planning.",
+      "sv": "En tidsbegränsad utredningsaktivitet som används för att undersöka en teknisk metod eller minska osäkerhet. Resultat informerar framtida planering."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "ReactNode",
+    "definition": {
+      "en": "A TypeScript type that represents any renderable React content. Can be a string, number, element, array, or null.",
+      "sv": "En TypeScript-typ som representerar vilket renderbart React-innehåll som helst. Kan vara en sträng, nummer, element, array eller null."
+    },
+    "domains": [
+      "React",
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "JSX.Element",
+    "definition": {
+      "en": "A TypeScript type that represents a JSX element. More specific than ReactNode, represents actual JSX elements.",
+      "sv": "En TypeScript-typ som representerar ett JSX-element. Mer specifik än ReactNode, representerar faktiska JSX-element."
+    },
+    "domains": [
+      "React",
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Unopinionated",
+    "definition": {
+      "en": "A framework or library that doesn't enforce a specific way of doing things. Provides flexibility but requires more decisions. React is unopinionated about routing, state management, etc.",
+      "sv": "Ett ramverk eller bibliotek som inte tvingar fram ett specifikt sätt att göra saker. Ger flexibilitet men kräver fler beslut. React är unopinionated om routing, state management, etc."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "clsx",
+    "definition": {
+      "en": "A tiny utility for constructing className strings conditionally. Useful for applying CSS classes based on conditions.",
+      "sv": "Ett litet verktyg för att konstruera className-strängar villkorligt. Användbart för att tillämpa CSS-klasser baserat på villkor."
+    },
+    "domains": [
+      "React",
+      "JavaScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Immutable",
+    "definition": {
+      "en": "A value that cannot be changed after it's created. In React, state updates should be immutable - create new objects/arrays instead of mutating existing ones.",
+      "sv": "Ett värde som inte kan ändras efter att det skapats. I React bör state-uppdateringar vara immutable - skapa nya objekt/arrays istället för att mutera befintliga."
+    },
+    "domains": [
+      "React",
+      "JavaScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Pure Functions",
+    "definition": {
+      "en": "Functions that always return the same output for the same input and have no side effects. Important for React's predictability.",
+      "sv": "Funktioner som alltid returnerar samma utdata för samma indata och har inga sidoeffekter. Viktigt för Reacts förutsägbarhet."
+    },
+    "domains": [
+      "React",
+      "JavaScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "RedwoodJS",
+    "definition": {
+      "en": "A full-stack framework for the Jamstack built on React, GraphQL, and Prisma. Provides a complete web application framework.",
+      "sv": "Ett full-stack ramverk för Jamstack byggt på React, GraphQL och Prisma. Tillhandahåller ett komplett webbapplikationsramverk."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "TanStack",
+    "definition": {
+      "en": "A collection of TypeScript-first libraries for building modern web applications. Includes TanStack Query (React Query), TanStack Router, and TanStack Table.",
+      "sv": "En samling TypeScript-först bibliotek för att bygga moderna webbapplikationer. Inkluderar TanStack Query (React Query), TanStack Router och TanStack Table."
+    },
+    "domains": [
+      "React",
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Expo",
+    "definition": {
+      "en": "A framework and platform for building React Native applications. Provides tools and services for development, building, and deployment.",
+      "sv": "Ett ramverk och plattform för att bygga React Native-applikationer. Tillhandahåller verktyg och tjänster för utveckling, byggning och distribution."
+    },
+    "domains": [
+      "React Native"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "React Router",
+    "definition": {
+      "en": "A routing library for React applications. Enables navigation between different components based on URL changes.",
+      "sv": "Ett routing-bibliotek för React-applikationer. Möjliggör navigering mellan olika komponenter baserat på URL-ändringar."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Zustand",
+    "definition": {
+      "en": "A small, fast, and scalable state management solution for React. Uses hooks and doesn't require providers.",
+      "sv": "En liten, snabb och skalbar state management-lösning för React. Använder hooks och kräver inte providers."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Jotai",
+    "definition": {
+      "en": "A primitive and flexible state management library for React. Uses atomic state - small, independent pieces of state.",
+      "sv": "Ett primitivt och flexibelt state management-bibliotek för React. Använder atomisk state - små, oberoende delar av state."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "MobX",
+    "definition": {
+      "en": "A state management library that makes state management simple and scalable by transparently applying functional reactive programming.",
+      "sv": "Ett state management-bibliotek som gör state management enkelt och skalbart genom att transparent tillämpa funktionell reaktiv programmering."
+    },
+    "domains": [
+      "React",
+      "JavaScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Recoil",
+    "definition": {
+      "en": "A state management library for React created by Facebook. Provides a more intuitive way to manage global state.",
+      "sv": "Ett state management-bibliotek för React skapat av Facebook. Tillhandahåller ett mer intuitivt sätt att hantera global state."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "React Hook Form",
+    "definition": {
+      "en": "A library for building performant forms in React with minimal re-renders. Provides validation and error handling.",
+      "sv": "Ett bibliotek för att bygga prestandaformulär i React med minimala omrenderingar. Tillhandahåller validering och felhantering."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "React Query",
+    "definition": {
+      "en": "A data fetching library for React that handles server state, caching, synchronization, and more. Now part of TanStack Query.",
+      "sv": "Ett datahämtningsbibliotek för React som hanterar server state, caching, synkronisering och mer. Nu del av TanStack Query."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Hoppscotch",
+    "definition": {
+      "en": "An open-source API development ecosystem. Provides a lightweight alternative to Postman for testing APIs.",
+      "sv": "Ett open source API-utvecklingsekosystem. Tillhandahåller ett lättviktigt alternativ till Postman för att testa API:er."
+    },
+    "domains": [
+      "General",
+      "Backend",
+      "Testing"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Remix",
+    "definition": {
+      "en": "A full-stack web framework built on React Router. Focuses on web fundamentals and progressive enhancement.",
+      "sv": "Ett full-stack webbramverk byggt på React Router. Fokuserar på webbfundament och progressiv förbättring."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Lucide",
+    "definition": {
+      "en": "A collection of open-source icon libraries. Provides beautiful, consistent icons for React, Vue, and other frameworks.",
+      "sv": "En samling open source ikonbibliotek. Tillhandahåller vackra, konsekventa ikoner för React, Vue och andra ramverk."
+    },
+    "domains": [
+      "React",
+      "UX/UI"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Astro",
+    "definition": {
+      "en": "A web framework for building fast, content-focused websites. Allows you to use React, Vue, or other frameworks for components.",
+      "sv": "Ett webbramverk för att bygga snabba, innehållsfokuserade webbplatser. Låter dig använda React, Vue eller andra ramverk för komponenter."
+    },
+    "domains": [
+      "React",
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Custom Hook",
+    "definition": {
+      "en": "A JavaScript function whose name starts with 'use' and that can call other hooks. Allows you to extract and reuse stateful logic.",
+      "sv": "En JavaScript-funktion vars namn börjar med 'use' och som kan anropa andra hooks. Tillåter dig att extrahera och återanvända stateful logik."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "useFetch",
+    "definition": {
+      "en": "A custom hook pattern for fetching data in React components. Encapsulates data fetching logic and loading/error states.",
+      "sv": "Ett custom hook-mönster för att hämta data i React-komponenter. Kapslar in datahämtningslogik och loading/fel-tillstånd."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "dnd kit",
+    "definition": {
+      "en": "A modern drag and drop toolkit for React. Provides accessible drag and drop functionality with full keyboard support.",
+      "sv": "Ett modernt drag and drop-verktygslåda för React. Tillhandahåller tillgänglig drag and drop-funktionalitet med fullt tangentbordsstöd."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "React DnD",
+    "definition": {
+      "en": "A set of React utilities for building drag and drop interfaces. Provides higher-order components for drag and drop functionality.",
+      "sv": "En uppsättning React-verktyg för att bygga drag and drop-gränssnitt. Tillhandahåller higher-order components för drag and drop-funktionalitet."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Framer Motion",
+    "definition": {
+      "en": "A production-ready motion library for React. Makes it easy to create smooth animations and gestures.",
+      "sv": "Ett produktionsklart motion-bibliotek för React. Gör det enkelt att skapa mjuka animationer och gester."
+    },
+    "domains": [
+      "React",
+      "UX/UI"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Puck Editor",
+    "definition": {
+      "en": "A visual editor for React components. Allows non-developers to build pages visually.",
+      "sv": "En visuell redigerare för React-komponenter. Tillåter icke-utvecklare att bygga sidor visuellt."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "React Aria",
+    "definition": {
+      "en": "A library of React hooks that provides accessible UI primitives. Built by Adobe for building accessible design systems.",
+      "sv": "Ett bibliotek med React hooks som tillhandahåller tillgängliga UI-primitiver. Byggt av Adobe för att bygga tillgängliga designsystem."
+    },
+    "domains": [
+      "React",
+      "UX/UI"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Headless Component Libraries",
+    "definition": {
+      "en": "Component libraries that provide logic and behavior without styling. Allows full control over visual appearance. Examples include React Aria and Radix UI.",
+      "sv": "Komponentbibliotek som tillhandahåller logik och beteende utan styling. Tillåter full kontroll över visuellt utseende. Exempel inkluderar React Aria och Radix UI."
+    },
+    "domains": [
+      "React",
+      "UX/UI"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Gatsby",
+    "definition": {
+      "en": "A React-based static site generator. Uses GraphQL to pull data from various sources and generates static HTML at build time.",
+      "sv": "En React-baserad statisk webbplatsgenerator. Använder GraphQL för att hämta data från olika källor och genererar statisk HTML vid byggtid."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Vue",
+    "definition": {
+      "en": "A progressive JavaScript framework for building user interfaces. Similar to React but with a different approach to reactivity.",
+      "sv": "Ett progressivt JavaScript-ramverk för att bygga användargränssnitt. Liknande React men med ett annat tillvägagångssätt för reaktivitet."
+    },
+    "domains": [
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "nuqs",
+    "definition": {
+      "en": "A library for type-safe search params in Next.js. Provides hooks for reading and writing URL search parameters.",
+      "sv": "Ett bibliotek för typsäkra sökparametrar i Next.js. Tillhandahåller hooks för att läsa och skriva URL-sökparametrar."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "CDN",
+    "definition": {
+      "en": "Content Delivery Network - a network of distributed servers that deliver web content to users based on their geographic location. Improves performance and availability.",
+      "sv": "Content Delivery Network - ett nätverk av distribuerade servrar som levererar webbinnehåll till användare baserat på deras geografiska plats. Förbättrar prestanda och tillgänglighet."
+    },
+    "domains": [
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "TanStack Query",
+    "definition": {
+      "en": "A powerful data synchronization library for React (formerly React Query). Handles server state, caching, and synchronization.",
+      "sv": "Ett kraftfullt datasynkroniseringsbibliotek för React (tidigare React Query). Hanterar server state, caching och synkronisering."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "tRPC",
+    "definition": {
+      "en": "End-to-end typesafe APIs for TypeScript. Allows you to build APIs with full type safety between client and server.",
+      "sv": "End-to-end typsäkra API:er för TypeScript. Låter dig bygga API:er med full typsäkerhet mellan klient och server."
+    },
+    "domains": [
+      "TypeScript",
+      "Backend",
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "CSS Modules",
+    "definition": {
+      "en": "A CSS file in which all class names are scoped locally by default. Prevents CSS class name collisions.",
+      "sv": "En CSS-fil där alla klassnamn är lokalt begränsade som standard. Förhindrar CSS-klassnamnskollisioner."
+    },
+    "domains": [
+      "CSS",
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "PandaCSS",
+    "definition": {
+      "en": "A CSS-in-JS library that generates static CSS at build time. Provides type-safe styling with excellent performance.",
+      "sv": "Ett CSS-in-JS-bibliotek som genererar statisk CSS vid byggtid. Tillhandahåller typsäker styling med utmärkt prestanda."
+    },
+    "domains": [
+      "CSS",
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "shadcn/ui",
+    "definition": {
+      "en": "A collection of re-usable components built with Radix UI and Tailwind CSS. Can be copied and pasted into your project.",
+      "sv": "En samling återanvändbara komponenter byggda med Radix UI och Tailwind CSS. Kan kopieras och klistras in i ditt projekt."
+    },
+    "domains": [
+      "React",
+      "Tailwind CSS",
+      "UX/UI"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Radix",
+    "definition": {
+      "en": "A low-level UI primitive library for building accessible design systems. Provides unstyled, accessible components.",
+      "sv": "Ett lågnivå UI-primitivbibliotek för att bygga tillgängliga designsystem. Tillhandahåller ostylesade, tillgängliga komponenter."
+    },
+    "domains": [
+      "React",
+      "UX/UI"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "react-spring",
+    "definition": {
+      "en": "A spring-physics based animation library for React. Provides smooth, natural animations based on physics principles.",
+      "sv": "Ett fysikbaserat animationsbibliotek för React. Tillhandahåller mjuka, naturliga animationer baserade på fysikprinciper."
+    },
+    "domains": [
+      "React",
+      "UX/UI"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "react-i18next",
+    "definition": {
+      "en": "A powerful internationalization framework for React. Enables multi-language support in React applications.",
+      "sv": "Ett kraftfullt internationaliseringsramverk för React. Möjliggör flerspråkigt stöd i React-applikationer."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Animate.css",
+    "definition": {
+      "en": "A library of ready-to-use CSS animations. Provides cross-browser animations that can be applied with simple CSS classes.",
+      "sv": "Ett bibliotek med redoanvändbara CSS-animationer. Tillhandahåller cross-browser animationer som kan tillämpas med enkla CSS-klasser."
+    },
+    "domains": [
+      "CSS",
+      "UX/UI"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "React Springs",
+    "definition": {
+      "en": "A spring-physics based animation library for React. Creates smooth, natural animations using physics-based motion.",
+      "sv": "Ett fysikbaserat animationsbibliotek för React. Skapar mjuka, naturliga animationer med fysikbaserad rörelse."
+    },
+    "domains": [
+      "React",
+      "UX/UI"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Anime.js",
+    "definition": {
+      "en": "A lightweight JavaScript animation library. Works with any DOM elements, CSS properties, or SVG attributes.",
+      "sv": "Ett lättviktigt JavaScript-animationsbibliotek. Fungerar med alla DOM-element, CSS-egenskaper eller SVG-attribut."
+    },
+    "domains": [
+      "JavaScript",
+      "UX/UI"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "GSAP",
+    "definition": {
+      "en": "GreenSock Animation Platform - a professional-grade animation library for JavaScript. Provides high-performance animations.",
+      "sv": "GreenSock Animation Platform - ett professionellt animationsbibliotek för JavaScript. Tillhandahåller högpresterande animationer."
+    },
+    "domains": [
+      "JavaScript",
+      "UX/UI"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Third-Party Library",
+    "definition": {
+      "en": "A library created and maintained by someone other than the core framework team. Can extend functionality but adds dependencies.",
+      "sv": "Ett bibliotek skapat och underhållet av någon annan än kärnramverksteamet. Kan utöka funktionalitet men lägger till beroenden."
+    },
+    "domains": [
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Rspack",
+    "definition": {
+      "en": "A fast Rust-based web bundler compatible with webpack. Provides faster builds than webpack.",
+      "sv": "En snabb Rust-baserad webbbundler kompatibel med webpack. Tillhandahåller snabbare byggen än webpack."
+    },
+    "domains": [
+      "React",
+      "JavaScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "uuid",
+    "definition": {
+      "en": "Universally Unique Identifier - a library for generating unique IDs. Useful for creating unique keys in React lists.",
+      "sv": "Universally Unique Identifier - ett bibliotek för att generera unika ID:n. Användbart för att skapa unika nycklar i React-listor."
+    },
+    "domains": [
+      "JavaScript",
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Jest",
+    "definition": {
+      "en": "A JavaScript testing framework developed by Facebook. Provides a complete testing solution with mocking, assertions, and coverage.",
+      "sv": "Ett JavaScript-testramverk utvecklat av Facebook. Tillhandahåller en komplett testlösning med mocking, assertions och täckning."
+    },
+    "domains": [
+      "Testing",
+      "JavaScript",
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "React Testing Library",
+    "definition": {
+      "en": "A testing library for React that encourages testing from the user's perspective. Focuses on behavior rather than implementation.",
+      "sv": "Ett testbibliotek för React som uppmuntrar testning från användarens perspektiv. Fokuserar på beteende snarare än implementation."
+    },
+    "domains": [
+      "Testing",
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Vitest",
+    "definition": {
+      "en": "A fast unit test framework powered by Vite. Provides Jest-compatible API with faster execution.",
+      "sv": "Ett snabbt enhetstestramverk drivet av Vite. Tillhandahåller Jest-kompatibelt API med snabbare körning."
+    },
+    "domains": [
+      "Testing",
+      "JavaScript",
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Storybook",
+    "definition": {
+      "en": "A tool for building UI components in isolation. Allows you to develop and test components independently.",
+      "sv": "Ett verktyg för att bygga UI-komponenter i isolering. Låter dig utveckla och testa komponenter oberoende."
+    },
+    "domains": [
+      "Testing",
+      "React",
+      "UX/UI"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Mocha",
+    "definition": {
+      "en": "A JavaScript test framework running on Node.js. Provides a flexible testing framework with various assertion libraries.",
+      "sv": "Ett JavaScript-testramverk som kör på Node.js. Tillhandahåller ett flexibelt testramverk med olika assertion-bibliotek."
+    },
+    "domains": [
+      "Testing",
+      "JavaScript",
+      "Node.js"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Playwright",
+    "definition": {
+      "en": "An end-to-end testing framework for web applications. Provides reliable cross-browser testing with a single API.",
+      "sv": "Ett end-to-end testramverk för webbapplikationer. Tillhandahåller tillförlitlig cross-browser testning med ett enda API."
+    },
+    "domains": [
+      "Testing"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Styled Components",
+    "definition": {
+      "en": "A CSS-in-JS library for React. Allows you to write CSS code within JavaScript components using tagged template literals.",
+      "sv": "Ett CSS-in-JS-bibliotek för React. Låter dig skriva CSS-kod inom JavaScript-komponenter med taggade template literals."
+    },
+    "domains": [
+      "React",
+      "CSS"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Victory",
+    "definition": {
+      "en": "A collection of modular charting components for React. Provides composable, flexible charting components.",
+      "sv": "En samling modulära diagramkomponenter för React. Tillhandahåller komponerbara, flexibla diagramkomponenter."
+    },
+    "domains": [
+      "React",
+      "UX/UI"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "React Developer Tools",
+    "definition": {
+      "en": "Browser extensions for debugging React applications. Provides insights into component hierarchy, props, and state.",
+      "sv": "Webbläsartillägg för att felsöka React-applikationer. Ger insikter om komponenthierarki, props och state."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "React Dropzone",
+    "definition": {
+      "en": "A React component for drag-and-drop file uploads. Provides a simple interface for file upload functionality.",
+      "sv": "En React-komponent för drag-and-drop filuppladdningar. Tillhandahåller ett enkelt gränssnitt för filuppladdningsfunktionalitet."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "SWR",
+    "definition": {
+      "en": "Stale-While-Revalidate - a React Hooks library for data fetching. Provides caching, revalidation, and error handling.",
+      "sv": "Stale-While-Revalidate - ett React Hooks-bibliotek för datahämtning. Tillhandahåller caching, revalidering och felhantering."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "RTK Query",
+    "definition": {
+      "en": "Redux Toolkit Query - a powerful data fetching and caching tool for Redux. Simplifies data fetching with automatic caching.",
+      "sv": "Redux Toolkit Query - ett kraftfullt datahämtnings- och cachingverktyg för Redux. Förenklar datahämtning med automatisk caching."
+    },
+    "domains": [
+      "React"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Yup",
+    "definition": {
+      "en": "A JavaScript schema builder for value parsing and validation. Commonly used with Formik for form validation in React.",
+      "sv": "En JavaScript schema-builder för värdeparsning och validering. Används vanligtvis med Formik för formulärvalidering i React."
+    },
+    "domains": [
+      "React",
+      "JavaScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Three.js",
+    "definition": {
+      "en": "A JavaScript library for creating 3D graphics in the browser. Provides WebGL abstractions for 3D rendering.",
+      "sv": "Ett JavaScript-bibliotek för att skapa 3D-grafik i webbläsaren. Tillhandahåller WebGL-abstraktioner för 3D-rendering."
+    },
+    "domains": [
+      "JavaScript",
+      "UX/UI"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Hero Icons",
+    "definition": {
+      "en": "A set of free MIT-licensed SVG icons optimized for use in web applications. Available in outline and solid styles.",
+      "sv": "En uppsättning gratis MIT-licensierade SVG-ikoner optimerade för användning i webbapplikationer. Tillgängliga i outline- och solid-stilar."
+    },
+    "domains": [
+      "UX/UI"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Font Awesome",
+    "definition": {
+      "en": "A popular icon library with thousands of icons. Available as web fonts or SVG icons.",
+      "sv": "Ett populärt ikonbibliotek med tusentals ikoner. Tillgängligt som webbtypsnitt eller SVG-ikoner."
+    },
+    "domains": [
+      "UX/UI"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Svelte",
+    "definition": {
+      "en": "A component framework that compiles to vanilla JavaScript. Provides a different approach to building user interfaces.",
+      "sv": "Ett komponentramverk som kompilerar till vanilla JavaScript. Tillhandahåller ett annat tillvägagångssätt för att bygga användargränssnitt."
+    },
+    "domains": [
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Yarn",
+    "definition": {
+      "en": "A fast, reliable, and secure package manager for JavaScript. Alternative to npm with improved performance and features.",
+      "sv": "En snabb, tillförlitlig och säker pakethanterare för JavaScript. Alternativ till npm med förbättrad prestanda och funktioner."
+    },
+    "domains": [
+      "JavaScript",
+      "TypeScript",
+      "Node.js"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "pnpm",
+    "definition": {
+      "en": "A fast, disk space efficient package manager for JavaScript. Uses a content-addressable store to save disk space.",
+      "sv": "En snabb, diskutrymmeseffektiv pakethanterare för JavaScript. Använder en content-addressable store för att spara diskutrymme."
+    },
+    "domains": [
+      "JavaScript",
+      "TypeScript",
+      "Node.js"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "SSR",
+    "definition": {
+      "en": "Server-Side Rendering - the process of rendering web pages on the server before sending them to the client. Improves initial load time and SEO.",
+      "sv": "Server-Side Rendering - processen att rendera webbsidor på servern innan de skickas till klienten. Förbättrar initial laddningstid och SEO."
+    },
+    "domains": [
+      "React",
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Package Manager",
+    "definition": {
+      "en": "A tool that automates installing, updating, and managing software dependencies. Examples include npm, Yarn, and pnpm.",
+      "sv": "Ett verktyg som automatiserar installation, uppdatering och hantering av programvaruberoenden. Exempel inkluderar npm, Yarn och pnpm."
+    },
+    "domains": [
+      "JavaScript",
+      "TypeScript",
+      "Node.js"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "JSON",
+    "definition": {
+      "en": "JavaScript Object Notation - a lightweight data interchange format that is easy for humans to read and write, and easy for machines to parse and generate.",
+      "sv": "JavaScript Object Notation - ett lättviktigt datautbytesformat som är lätt för människor att läsa och skriva, och lätt för maskiner att parsa och generera."
+    },
+    "domains": [
+      "General",
+      "JavaScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Minifier",
+    "definition": {
+      "en": "A tool that reduces the size of code by removing whitespace, shortening variable names, and optimizing code. Improves load times.",
+      "sv": "Ett verktyg som minskar kodens storlek genom att ta bort blanksteg, förkorta variabelnamn och optimera kod. Förbättrar laddningstider."
+    },
+    "domains": [
+      "JavaScript",
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Linter",
+    "definition": {
+      "en": "A tool that analyzes code for potential errors, style issues, and best practices. Helps maintain code quality and consistency.",
+      "sv": "Ett verktyg som analyserar kod för potentiella fel, stilproblem och bästa praxis. Hjälper till att upprätthålla kodkvalitet och konsistens."
+    },
+    "domains": [
+      "JavaScript",
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Build Tool",
+    "definition": {
+      "en": "A tool that processes and transforms source code into production-ready code. Handles bundling, minification, transpilation, etc.",
+      "sv": "Ett verktyg som bearbetar och transformerar källkod till produktionsklar kod. Hanterar bundling, minifiering, transpilering, etc."
+    },
+    "domains": [
+      "JavaScript",
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": ".prettierrc",
+    "definition": {
+      "en": "A configuration file for Prettier that defines code formatting rules. Can be JSON, YAML, or JavaScript format.",
+      "sv": "En konfigurationsfil för Prettier som definierar kodformateringsregler. Kan vara JSON, YAML eller JavaScript-format."
+    },
+    "domains": [
+      "JavaScript",
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "README.md",
+    "definition": {
+      "en": "A markdown file that typically contains project documentation, setup instructions, usage examples, and other important information.",
+      "sv": "En markdown-fil som vanligtvis innehåller projektdokumentation, installationsinstruktioner, användningsexempel och annan viktig information."
+    },
+    "domains": [
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": ".gitignore",
+    "definition": {
+      "en": "A file that tells Git which files and directories to ignore when tracking changes. Prevents committing sensitive or unnecessary files.",
+      "sv": "En fil som talar om för Git vilka filer och kataloger som ska ignoreras när ändringar spåras. Förhindrar att committa känsliga eller onödiga filer."
+    },
+    "domains": [
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "AJAX",
+    "definition": {
+      "en": "Asynchronous JavaScript and XML - a technique for creating interactive web applications that exchange data with servers without reloading the page.",
+      "sv": "Asynchronous JavaScript and XML - en teknik för att skapa interaktiva webbapplikationer som utbyter data med servrar utan att ladda om sidan."
+    },
+    "domains": [
+      "JavaScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "jQuery",
+    "definition": {
+      "en": "A fast, small, and feature-rich JavaScript library. Simplifies HTML document traversal, event handling, and animation.",
+      "sv": "Ett snabbt, litet och funktionsrikt JavaScript-bibliotek. Förenklar HTML-dokumentgenomgång, händelsehantering och animation."
+    },
+    "domains": [
+      "JavaScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "XMLHttpRequest",
+    "definition": {
+      "en": "A JavaScript API used to make HTTP requests to servers. The foundation of AJAX functionality.",
+      "sv": "Ett JavaScript API som används för att göra HTTP-begäranden till servrar. Grunden för AJAX-funktionalitet."
+    },
+    "domains": [
+      "JavaScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "HTTP Verbs",
+    "definition": {
+      "en": "Methods that indicate the desired action to be performed on a resource. Common verbs include GET, POST, PUT, PATCH, DELETE, HEAD, and OPTIONS.",
+      "sv": "Metoder som indikerar den önskade åtgärden som ska utföras på en resurs. Vanliga verb inkluderar GET, POST, PUT, PATCH, DELETE, HEAD och OPTIONS."
+    },
+    "domains": [
+      "General",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "GET",
+    "definition": {
+      "en": "An HTTP method used to retrieve data from a server. Should not have side effects and can be cached.",
+      "sv": "En HTTP-metod som används för att hämta data från en server. Bör inte ha sidoeffekter och kan caches."
+    },
+    "domains": [
+      "General",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "POST",
+    "definition": {
+      "en": "An HTTP method used to send data to a server, typically to create a new resource. Can have side effects and is not cacheable.",
+      "sv": "En HTTP-metod som används för att skicka data till en server, vanligtvis för att skapa en ny resurs. Kan ha sidoeffekter och är inte cachebar."
+    },
+    "domains": [
+      "General",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "PUT",
+    "definition": {
+      "en": "An HTTP method used to update an entire resource. Replaces the entire resource with the new data.",
+      "sv": "En HTTP-metod som används för att uppdatera en hel resurs. Ersätter hela resursen med nya data."
+    },
+    "domains": [
+      "General",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "PATCH",
+    "definition": {
+      "en": "An HTTP method used to partially update a resource. Only modifies specified fields rather than replacing the entire resource.",
+      "sv": "En HTTP-metod som används för att delvis uppdatera en resurs. Modifierar endast angivna fält i stället för att ersätta hela resursen."
+    },
+    "domains": [
+      "General",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "DELETE",
+    "definition": {
+      "en": "An HTTP method used to delete a resource from the server.",
+      "sv": "En HTTP-metod som används för att ta bort en resurs från servern."
+    },
+    "domains": [
+      "General",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "API Key",
+    "definition": {
+      "en": "A unique identifier used to authenticate API requests. Acts as a secret token to authorize access to an API.",
+      "sv": "En unik identifierare som används för att autentisera API-begäranden. Fungerar som en hemlig token för att auktorisera åtkomst till ett API."
+    },
+    "domains": [
+      "General",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Turborepo",
+    "definition": {
+      "en": "A high-performance build system for JavaScript and TypeScript codebases. Enables faster builds for monorepos.",
+      "sv": "Ett högpresterande byggsystem för JavaScript- och TypeScript-kodbaser. Möjliggör snabbare byggen för monorepos."
+    },
+    "domains": [
+      "JavaScript",
+      "TypeScript",
+      "DevOps"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Parcel",
+    "definition": {
+      "en": "A zero-configuration web application bundler. Automatically handles dependencies and builds without configuration.",
+      "sv": "En nollkonfigurations webbapplikationsbundler. Hanterar automatiskt beroenden och bygger utan konfiguration."
+    },
+    "domains": [
+      "JavaScript",
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Rollup",
+    "definition": {
+      "en": "A module bundler for JavaScript that compiles small pieces of code into libraries or applications. Optimized for ES modules.",
+      "sv": "En modulbundler för JavaScript som kompilerar små kodbitar till bibliotek eller applikationer. Optimerad för ES-moduler."
+    },
+    "domains": [
+      "JavaScript",
+      "TypeScript"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Browserify",
+    "definition": {
+      "en": "A tool that allows you to use Node.js-style require() in the browser. Bundles dependencies for browser use.",
+      "sv": "Ett verktyg som låter dig använda Node.js-stil require() i webbläsaren. Paketerar beroenden för webbläsaranvändning."
+    },
+    "domains": [
+      "JavaScript",
+      "Node.js"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Gulp",
+    "definition": {
+      "en": "A toolkit for automating time-consuming tasks in development workflow. Uses code-over-configuration approach.",
+      "sv": "Ett verktygslåda för att automatisera tidskrävande uppgifter i utvecklingsarbetsflödet. Använder code-over-configuration-tillvägagångssätt."
+    },
+    "domains": [
+      "JavaScript",
+      "DevOps"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Grunt",
+    "definition": {
+      "en": "A JavaScript task runner that automates repetitive tasks. Uses configuration files to define tasks.",
+      "sv": "En JavaScript-task runner som automatiserar repetitiva uppgifter. Använder konfigurationsfiler för att definiera uppgifter."
+    },
+    "domains": [
+      "JavaScript",
+      "DevOps"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Flutter",
+    "definition": {
+      "en": "A UI toolkit from Google for building natively compiled applications for mobile, web, and desktop from a single codebase.",
+      "sv": "Ett UI-verktygslåda från Google för att bygga native kompilerade applikationer för mobil, webb och skrivbord från en enda kodbas."
+    },
+    "domains": [
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Hadoop",
+    "definition": {
+      "en": "An open-source framework for distributed storage and processing of large data sets across clusters of computers.",
+      "sv": "Ett open source-ramverk för distribuerad lagring och bearbetning av stora datasätt över kluster av datorer."
+    },
+    "domains": [
+      "Database",
+      "DevOps"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "CRM",
+    "definition": {
+      "en": "Customer Relationship Management - software that manages a company's interactions with customers and potential customers.",
+      "sv": "Customer Relationship Management - programvara som hanterar ett företags interaktioner med kunder och potentiella kunder."
+    },
+    "domains": [
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "ERP",
+    "definition": {
+      "en": "Enterprise Resource Planning - software that integrates various business processes and functions into a single system.",
+      "sv": "Enterprise Resource Planning - programvara som integrerar olika affärsprocesser och funktioner i ett enda system."
+    },
+    "domains": [
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "PIM",
+    "definition": {
+      "en": "Product Information Management - software that centralizes product information for use across multiple channels.",
+      "sv": "Product Information Management - programvara som centraliserar produktinformation för användning över flera kanaler."
+    },
+    "domains": [
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "SAP",
+    "definition": {
+      "en": "Systems, Applications & Products - a German enterprise software company known for ERP solutions. Often refers to SAP ERP software.",
+      "sv": "Systems, Applications & Products - ett tyskt företagsprogramvaruföretag känt för ERP-lösningar. Hänvisar ofta till SAP ERP-programvara."
+    },
+    "domains": [
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Active Directory",
+    "definition": {
+      "en": "A Microsoft directory service for Windows domain networks. Provides centralized authentication and authorization.",
+      "sv": "En Microsoft-katalogtjänst för Windows-domännätverk. Tillhandahåller centraliserad autentisering och auktorisering."
+    },
+    "domains": [
+      "General"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Total.js",
+    "definition": {
+      "en": "A Node.js web application framework that provides an MVC structure and many built-in features.",
+      "sv": "Ett Node.js webbapplikationsramverk som tillhandahåller en MVC-struktur och många inbyggda funktioner."
+    },
+    "domains": [
+      "Node.js",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "doT.js",
+    "definition": {
+      "en": "A fast and concise JavaScript templating engine for Node.js and browsers. Provides fast template rendering.",
+      "sv": "Ett snabbt och koncist JavaScript-templating-motor för Node.js och webbläsare. Tillhandahåller snabb mallrendering."
+    },
+    "domains": [
+      "Node.js",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Underscore.js",
+    "definition": {
+      "en": "A JavaScript utility library that provides helpful functions for working with arrays, objects, and functions.",
+      "sv": "Ett JavaScript-verktygsbibliotek som tillhandahåller användbara funktioner för att arbeta med arrays, objekt och funktioner."
+    },
+    "domains": [
+      "JavaScript",
+      "Node.js"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Webix",
+    "definition": {
+      "en": "A JavaScript UI library for building web applications. Provides a rich set of UI components and widgets.",
+      "sv": "Ett JavaScript UI-bibliotek för att bygga webbapplikationer. Tillhandahåller en omfattande uppsättning UI-komponenter och widgets."
+    },
+    "domains": [
+      "JavaScript",
+      "UX/UI"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Hogan.js",
+    "definition": {
+      "en": "A compiler for the Mustache templating language. Compiles templates to JavaScript functions for fast rendering.",
+      "sv": "En kompilator för Mustache-templatespråket. Kompilerar mallar till JavaScript-funktioner för snabb rendering."
+    },
+    "domains": [
+      "Node.js",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Marko.js",
+    "definition": {
+      "en": "A friendly and fast UI library that compiles templates to JavaScript. Provides excellent performance and developer experience.",
+      "sv": "Ett vänligt och snabbt UI-bibliotek som kompilerar mallar till JavaScript. Tillhandahåller utmärkt prestanda och utvecklarupplevelse."
+    },
+    "domains": [
+      "JavaScript",
+      "Backend"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Swarming",
+    "definition": {
+      "en": "An Agile practice where multiple team members work together on a single task to complete it faster.",
+      "sv": "En Agile-praktik där flera teammedlemmar arbetar tillsammans på en enda uppgift för att slutföra den snabbare."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Mobbing",
+    "definition": {
+      "en": "An Agile practice similar to swarming, where the entire team works together on a single task or problem.",
+      "sv": "En Agile-praktik liknande swarming, där hela teamet arbetar tillsammans på en enda uppgift eller problem."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Three Questions",
+    "definition": {
+      "en": "The format used in Daily Standup meetings: What did I do yesterday? What will I do today? Are there any impediments?",
+      "sv": "Formatet som används i Daily Standup-möten: Vad gjorde jag igår? Vad ska jag göra idag? Finns det några hinder?"
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Impediment",
+    "definition": {
+      "en": "An obstacle or blocker that prevents progress on work. The Scrum Master helps remove impediments.",
+      "sv": "Ett hinder eller blockerare som förhindrar framsteg i arbetet. Scrum Master hjälper till att ta bort hinder."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Information Radiator",
+    "definition": {
+      "en": "A visible display of information that provides continuous feedback about project status. Examples include burndown charts and Kanban boards.",
+      "sv": "En synlig visning av information som ger kontinuerlig feedback om projektstatus. Exempel inkluderar burndown-diagram och Kanban-tavlor."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Vertical Slicing",
+    "definition": {
+      "en": "Breaking down work into vertical slices that deliver end-to-end functionality through all layers (UI, business logic, database).",
+      "sv": "Att dela upp arbete i vertikala skivor som levererar end-to-end funktionalitet genom alla lager (UI, affärslogik, databas)."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "INVEST",
+    "definition": {
+      "en": "An acronym for good user story characteristics: Independent, Negotiable, Valuable, Estimable, Small, Testable.",
+      "sv": "Ett akronym för bra user story-egenskaper: Independent, Negotiable, Valuable, Estimable, Small, Testable."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Throughput",
+    "definition": {
+      "en": "The number of work items completed in a given time period. A key metric in Kanban for measuring team performance.",
+      "sv": "Antalet arbetsmoment som slutförs under en given tidsperiod. En nyckelmetrik i Kanban för att mäta teamets prestanda."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Cumulative Flow Diagram",
+    "definition": {
+      "en": "A visual tool in Kanban that shows the status of work items over time. Helps identify bottlenecks and predict completion.",
+      "sv": "Ett visuellt verktyg i Kanban som visar statusen för arbetsmoment över tid. Hjälper till att identifiera flaskhalsar och förutsäga slutförande."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Empiricism",
+    "definition": {
+      "en": "The core principle of Scrum - knowledge comes from experience and making decisions based on what is observed.",
+      "sv": "Kärnprincipen för Scrum - kunskap kommer från erfarenhet och att fatta beslut baserat på vad som observeras."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Inspect and Adapt",
+    "definition": {
+      "en": "A fundamental principle in Agile where teams regularly inspect their work and adapt their approach based on learnings.",
+      "sv": "En grundläggande princip i Agile där team regelbundet inspekterar sitt arbete och anpassar sitt tillvägagångssätt baserat på lärdomar."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Sustainable Pace",
+    "definition": {
+      "en": "A working pace that can be maintained indefinitely without burnout. One of the principles of Extreme Programming.",
+      "sv": "Ett arbetstempo som kan upprätthållas på obestämd tid utan utbrändhet. En av principerna för Extreme Programming."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Servant Leadership",
+    "definition": {
+      "en": "A leadership philosophy where the leader's primary role is to serve the team by removing obstacles and enabling success.",
+      "sv": "En ledarskapsfilosofi där ledarens primära roll är att tjäna teamet genom att ta bort hinder och möjliggöra framgång."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Transparency",
+    "definition": {
+      "en": "One of the three pillars of Scrum. All aspects of the process must be visible to those responsible for the outcome.",
+      "sv": "En av de tre pelarna i Scrum. Alla aspekter av processen måste vara synliga för dem som ansvarar för resultatet."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "The Three Pillars",
+    "definition": {
+      "en": "The foundation of Scrum: Transparency, Inspection, and Adaptation. All three must be present for Scrum to work.",
+      "sv": "Grunden för Scrum: Transparens, Inspektion och Anpassning. Alla tre måste finnas för att Scrum ska fungera."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Three Cs",
+    "definition": {
+      "en": "A format for writing user stories: Card (written description), Conversation (discussion), Confirmation (acceptance criteria).",
+      "sv": "Ett format för att skriva user stories: Card (skriftlig beskrivning), Conversation (diskussion), Confirmation (acceptance criteria)."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Timebox",
+    "definition": {
+      "en": "A fixed time period allocated to an activity. Used in Scrum to limit the duration of events and sprints.",
+      "sv": "En fast tidsperiod allokerad till en aktivitet. Används i Scrum för att begränsa varaktigheten av händelser och sprints."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Increment",
+    "definition": {
+      "en": "A concrete stepping stone toward the product goal. Each sprint produces an increment that adds to previous increments.",
+      "sv": "En konkret stegsten mot produktmålet. Varje sprint producerar en inkrement som lägger till tidigare inkrement."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Potentially Shippable",
+    "definition": {
+      "en": "A characteristic of a sprint increment - it should be complete enough to potentially be released to users.",
+      "sv": "En karakteristik av en sprint-inkrement - den bör vara tillräckligt komplett för att potentiellt släppas till användare."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Sprint Zero",
+    "definition": {
+      "en": "An unofficial sprint before the first official sprint, used for initial setup, infrastructure, and planning. Not part of standard Scrum.",
+      "sv": "En inofficiell sprint före den första officiella sprinten, används för initial installation, infrastruktur och planering. Ingår inte i standard Scrum."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  },
+  {
+    "term": "Hardening Sprints",
+    "definition": {
+      "en": "Sprints dedicated to fixing bugs, technical debt, and improving quality. Not part of standard Scrum but sometimes used.",
+      "sv": "Sprints dedikerade till att fixa buggar, teknisk skuld och förbättra kvalitet. Ingår inte i standard Scrum men används ibland."
+    },
+    "domains": [
+      "Agile"
+    ],
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T10:30:00Z"
+  }
+]

@@ -1,0 +1,18 @@
+<div class="app-container">
+  <div class="content-card">
+    <div class="content-padding">
+      <h1 class="app-title">{{ title() }}</h1>
+      <p class="app-subtitle">A glossary for all things loosely related to software development.</p>
+      <app-filter (filterChange)="onFilterChange($event)"></app-filter>
+      <app-search (queryChange)="onSearch($event)"></app-search>
+
+      <div class="glossary-grid">
+        @for (entry of filteredEntries(); track entry.term) {
+          <app-glossary-card [entry]="entry"></app-glossary-card>
+        }
+      </div>
+    </div>
+  </div>
+</div>
+
+<router-outlet />

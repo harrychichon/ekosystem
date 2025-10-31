@@ -1,0 +1,7 @@
+<mat-chip-listbox multiple [(ngModel)]="selectedDomains" (ngModelChange)="onSelectionChange()">
+  @for (domain of filters; track domain) {
+    <mat-chip-option [value]="domain">
+      {{ domain }}
+    </mat-chip-option>
+  }
+</mat-chip-listbox>

@@ -1,0 +1,10 @@
+:host {
+
+  max-width: 500px;
+}
+
+mat-form-field {
+  max-width: 500px;
+  display: block;
+}
+

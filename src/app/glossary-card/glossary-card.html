@@ -1,0 +1,21 @@
+<mat-card>
+  <mat-card-header>
+    <mat-card-title>{{ entry.term }}</mat-card-title>
+    <button
+      matButton="elevated"
+      class="language-toggle"
+      (click)="toggleLanguage()"
+      [attr.aria-label]="'Currently viewing ' + languageLabel + ', click to switch to ' + switchToLanguage"
+    >
+      {{ languageLabel }}
+    </button>
+  </mat-card-header>
+  <mat-card-content>
+    <p>{{ currentDefinition }}</p>
+    <div class="domains">
+      @for (domain of entry.domains; track domain) {
+        <mat-chip>{{ domain }}</mat-chip>
+      }
+    </div>
+  </mat-card-content>
+</mat-card>
